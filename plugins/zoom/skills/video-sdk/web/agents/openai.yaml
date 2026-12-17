@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Video SDK - Web 开发"
+  short_description: "面向 Web 的 JavaScript/TypeScript 视频集成。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 会议 SDK（Web）"
+  short_description: "将 Zoom 会议能力嵌入 Web 应用。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Alpha 测试技能"
+  short_description: "plugin-eval 测试自带技能之一。"

@@ -1,0 +1,6 @@
+interface:
+  display_name: "用户研究"
+  short_description: "研究数字产品的用户体验痛点与流程摩擦。"
+  default_prompt: "Research user pain and workflow friction for this product."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,3 @@
+interface:
+  display_name: "CircleCI 命令行"
+  short_description: "使用命令行操作并排查 CircleCI 问题。"

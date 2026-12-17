@@ -1,0 +1,3 @@
+interface:
+  display_name: "NCBI BLAST"
+  short_description: "运行并总结 NCBI BLAST 任务。"

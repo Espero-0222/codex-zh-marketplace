@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Video SDK - Windows 开发"
+  short_description: "面向 Windows 的 C++ 视频会话集成。"
+policy:
+  allow_implicit_invocation: false

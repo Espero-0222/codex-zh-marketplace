@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Video SDK UI Toolkit"
+  short_description: "用于 Zoom Video SDK UI Toolkit。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,3 @@
+interface:
+  display_name: "NemoClaw 用户入门"
+  short_description: "安装 NemoClaw、启动沙箱并运行首个智能体提示。"

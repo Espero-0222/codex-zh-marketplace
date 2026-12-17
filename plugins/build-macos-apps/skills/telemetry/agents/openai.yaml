@@ -1,0 +1,4 @@
+interface:
+  display_name: "遥测"
+  short_description: "添加轻量 Logger 埋点并验证 macOS 运行时事件。"
+  default_prompt: "Use $telemetry to add focused Logger instrumentation for macOS windows, sidebar, menu, and menu bar actions, then verify the emitted events with Console or log stream after running the app."

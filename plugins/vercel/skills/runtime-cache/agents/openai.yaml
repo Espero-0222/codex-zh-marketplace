@@ -1,0 +1,3 @@
+interface:
+  display_name: "运行时缓存"
+  short_description: "Vercel Runtime Cache API 指南——按区域临时键值缓存与标签失效。"

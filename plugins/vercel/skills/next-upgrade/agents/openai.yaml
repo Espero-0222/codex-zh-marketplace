@@ -1,0 +1,3 @@
+interface:
+  display_name: "升级 Next.js"
+  short_description: "Next.js 版本升级与 codemod 专家指南。"

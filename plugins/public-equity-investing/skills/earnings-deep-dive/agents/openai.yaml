@@ -1,0 +1,5 @@
+interface:
+  display_name: "财报深度分析与总结"
+  short_description: "完整的财报后深度分析，含超预期/不及预期、EPS 质量、电话会问答等。"
+policy:
+  allow_implicit_invocation: false

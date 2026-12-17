@@ -1,0 +1,4 @@
+interface:
+  display_name: "BCL 转 FASTQ"
+  short_description: "验证 BCL 运行目录并规划 FASTQ 转换。"
+  default_prompt: "Inspect this Illumina run folder and sample sheet, validate demultiplexing parameters, check BCL conversion tools, and prepare a metrics-aware demux plan."

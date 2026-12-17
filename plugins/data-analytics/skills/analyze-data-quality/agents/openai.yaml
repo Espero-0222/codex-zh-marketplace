@@ -1,0 +1,6 @@
+interface:
+  display_name: "分析数据质量"
+  short_description: "在分析或发布前评估表与数据集质量。"
+  default_prompt: "Assess a dataset or table for quality risks before I rely on it for analysis or reporting."
+policy:
+  allow_implicit_invocation: true

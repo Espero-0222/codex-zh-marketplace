@@ -1,0 +1,4 @@
+interface:
+  display_name: "ATAC-seq 峰 QC"
+  short_description: "深入规划 ATAC-seq 质控、峰值与可及性分析。"
+  default_prompt: "Plan an ATAC-seq QC and peak-calling workflow, check replicate and TSS/FRiP requirements, and prepare a preflight-first command."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "QuickGO"
+  short_description: "获取 QuickGO 本体与注释摘要。"

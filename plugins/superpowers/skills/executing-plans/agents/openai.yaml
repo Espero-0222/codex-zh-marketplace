@@ -1,0 +1,3 @@
+interface:
+  display_name: "执行计划"
+  short_description: "按书面实现计划执行并在检查点评审。"

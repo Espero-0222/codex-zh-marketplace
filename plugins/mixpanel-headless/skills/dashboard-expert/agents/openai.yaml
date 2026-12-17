@@ -1,0 +1,3 @@
+interface:
+  display_name: "仪表盘专家"
+  short_description: "对 Mixpanel 仪表盘进行完整的增删改查与分析。"

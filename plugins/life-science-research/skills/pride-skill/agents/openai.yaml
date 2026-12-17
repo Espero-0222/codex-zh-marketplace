@@ -1,0 +1,3 @@
+interface:
+  display_name: "PRIDE"
+  short_description: "获取 PRIDE 蛋白质组学摘要。"

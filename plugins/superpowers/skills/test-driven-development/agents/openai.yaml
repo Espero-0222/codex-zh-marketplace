@@ -1,0 +1,3 @@
+interface:
+  display_name: "测试驱动开发"
+  short_description: "以测试优先方式实现功能与修复缺陷。"

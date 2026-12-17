@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo Tailwind 配置"
+  short_description: "在 Expo 中配置 Tailwind CSS v4、react-native-css、NativeWind v5 与 CSS 包装器。"
+  default_prompt: "Use $expo-tailwind-setup to install and configure Tailwind CSS v4 with Expo, NativeWind v5, react-native-css, Metro, PostCSS, global CSS, typed component wrappers, and theme variables."

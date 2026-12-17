@@ -1,0 +1,3 @@
+interface:
+  display_name: "OpenAI API 排查"
+  short_description: "诊断常见 OpenAI API 错误以解除开发阻塞。"

@@ -1,0 +1,27 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "ClickUp"
+  },
+  "description": "将 Codex 变成你的 ClickUp 指挥中心，用于管理任务、项目与协作。",
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "composerIcon": "./assets/composer-icon.png",
+    "defaultPrompt": [
+      "Flag whether Sprint 14: Simplifying UI is at risk"
+    ],
+    "developerName": "ClickUp",
+    "displayName": "ClickUp",
+    "logo": "./assets/logo.png",
+    "longDescription": "将 Codex 变成你的 ClickUp 指挥中心，用于管理任务、项目与协作。",
+    "screenshots": [],
+    "shortDescription": "把 Codex 变成你的 ClickUp 指挥中心",
+    "websiteURL": "https://clickup.com"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "name": "clickup",
+  "repository": "https://github.com/openai/plugins",
+  "version": "1.0.3"
+}

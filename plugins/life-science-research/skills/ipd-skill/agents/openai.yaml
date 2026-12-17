@@ -1,0 +1,3 @@
+interface:
+  display_name: "IPD"
+  short_description: "获取 IPD 等位基因摘要。"

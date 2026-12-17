@@ -1,0 +1,49 @@
+{
+  "name": "test-android-apps",
+  "version": "0.1.2",
+  "description": "使用模拟器工作流测试 Android 应用，覆盖问题复现、截图、界面检查、日志采集和性能分析。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://openai.com/",
+  "repository": "https://github.com/openai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "android",
+    "adb",
+    "emulator",
+    "qa",
+    "logcat",
+    "uiautomator",
+    "performance",
+    "simpleperf",
+    "perfetto",
+    "memory",
+    "leaks",
+    "heap"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "测试 Android 应用",
+    "shortDescription": "从 Android 模拟器复现问题、检查界面并采集性能证据",
+    "longDescription": "使用“测试 Android 应用”构建并安装应用变体，通过 adb 输入事件驱动已启动的 Android 模拟器，检查 UI 树，截取屏幕截图，收集 logcat 输出，并在复现问题时采集 Simpleperf、Perfetto、gfxinfo 或内存/泄漏证据。",
+    "developerName": "OpenAI",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/terms-of-use/",
+    "defaultPrompt": [
+      "Use Test Android Apps to reproduce an emulator issue, then capture screenshots, logs, UI state, and performance evidence."
+    ],
+    "brandColor": "#3DDC84",
+    "composerIcon": "./assets/test-android-apps-small.svg",
+    "logo": "./assets/app-icon.png",
+    "screenshots": []
+  }
+}

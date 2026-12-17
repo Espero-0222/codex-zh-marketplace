@@ -1,0 +1,6 @@
+interface:
+  display_name: "报告转 PDF"
+  short_description: "将静态 Data Analytics 报告导出为经过验证的 PDF 文件。"
+  default_prompt: "Convert an existing Data Analytics HTML report or export into a verified PDF artifact."
+policy:
+  allow_implicit_invocation: false

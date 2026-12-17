@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom AI Services Scribe"
+  short_description: "用于 Scribe 智能纪要。"
+policy:
+  allow_implicit_invocation: false

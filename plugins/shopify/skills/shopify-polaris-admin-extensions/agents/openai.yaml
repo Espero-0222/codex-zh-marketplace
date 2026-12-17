@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify Polaris 管理扩展"
+  short_description: "构建 Admin UI 扩展。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-polaris-admin-extensions to build Shopify Admin UI extensions."

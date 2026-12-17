@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Video SDK（Flutter）"
+  short_description: "用于构建 Flutter 自定义视频会话。"
+policy:
+  allow_implicit_invocation: false

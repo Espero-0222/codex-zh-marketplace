@@ -1,0 +1,5 @@
+interface:
+  display_name: "构建 Zoom Video SDK 应用"
+  short_description: "用于 Video SDK。"
+policy:
+  allow_implicit_invocation: false

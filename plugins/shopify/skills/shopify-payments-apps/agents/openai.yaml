@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify 支付应用"
+  short_description: "构建支付应用集成。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-payments-apps to build a Shopify Payments Apps API integration."

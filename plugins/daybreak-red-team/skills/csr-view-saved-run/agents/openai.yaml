@@ -1,0 +1,3 @@
+interface:
+  display_name: "Daybreak 红队结果查看器"
+  short_description: "在本地查看已保存的评估结果。"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "FigJam 工具调用"
+  short_description: "指导在 FigJam 场景中正确使用 use_figma MCP 工具。"

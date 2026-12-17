@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 虚拟助手 - Android"
+  short_description: "通过 WebView 集成 Zoom Virtual Agent（Java/Kotlin）。"
+policy:
+  allow_implicit_invocation: false

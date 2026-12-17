@@ -1,0 +1,29 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Shopify"
+  },
+  "description": "Shopify 让建店和店铺管理像对话一样简单。连接现有商店，或描述业务来创建新网店；通过聊天添加商品、调整各地点库存、创建折扣码、浏览最近订单、查看客户详情，或拉取店铺表现分析。",
+  "interface": {
+    "capabilities": [],
+    "category": "Business & Operations",
+    "composerIcon": "./assets/composer-icon.svg",
+    "defaultPrompt": [
+      "Upload and add this product to my store.",
+      "Show me the products I have in my store.",
+      "Show me my store's sales for the past three weeks."
+    ],
+    "developerName": "Shopify",
+    "displayName": "Shopify",
+    "logo": "./assets/logo.png",
+    "longDescription": "Shopify 让建店和店铺管理像对话一样简单。连接现有商店，或描述业务来创建新网店；通过聊天添加商品、调整各地点库存、创建折扣码、浏览最近订单、查看客户详情，或拉取店铺表现分析。",
+    "privacyPolicyURL": "https://www.shopify.com/legal/privacy",
+    "shortDescription": "构建并管理你的商店",
+    "supportURL": "https://help.shopify.com",
+    "termsOfServiceURL": "https://www.shopify.com/legal/terms",
+    "websiteURL": "https://shopify.com"
+  },
+  "name": "shopify",
+  "skills": "./skills/",
+  "version": "3.0.0"
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "RCSB PDB"
+  short_description: "获取 RCSB PDB 结构摘要。"

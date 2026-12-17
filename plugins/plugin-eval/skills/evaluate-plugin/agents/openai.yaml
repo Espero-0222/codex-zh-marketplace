@@ -1,0 +1,3 @@
+interface:
+  display_name: "评估插件"
+  short_description: "评估本地 Codex 插件。"

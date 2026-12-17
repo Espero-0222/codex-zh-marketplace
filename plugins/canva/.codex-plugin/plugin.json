@@ -1,0 +1,29 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Canva Pty Ltd."
+  },
+  "description": "将 Canva 设计工作流带入 Codex，通过自然对话创建、优化和评审设计。可用技能包括：社媒尺寸调整、批量创建、编辑设计、获取设计反馈、落实反馈、品牌检查。安装后可直接用自然语言描述需求，或通过 @Canva 调用。使用前需连接 Canva 账号，批量创建需要符合条件的 Canva Enterprise 套餐。",
+  "interface": {
+    "capabilities": [],
+    "category": "Creativity",
+    "composerIcon": "./assets/composer-icon.png",
+    "defaultPrompt": [
+      "Create some social media posts based on our October campaign brief",
+      "Use these latest investor meeting notes to make a Q1 2026 pitch deck",
+      "Can you resize this poster as an Instagram post for my online store?"
+    ],
+    "developerName": "Canva Pty Ltd.",
+    "displayName": "Canva",
+    "logo": "./assets/logo.png",
+    "longDescription": "将 Canva 设计工作流带入 Codex，通过自然对话创建、优化和评审设计。可用技能包括：社媒尺寸调整（一步适配 Facebook、Instagram 和 LinkedIn）、批量创建（使用品牌模板从表格数据生成多个设计）、编辑设计（更新文本、媒体和格式，或调整元素位置和大小）、获取设计反馈（获得视觉层级、布局、可读性、一致性和无障碍的结构化反馈）、落实反馈（查看评论线程并应用明确可执行的修改）、品牌检查（检查颜色、字体、标志使用和文案是否符合品牌规范）。安装后可直接用自然语言描述需求，或通过 @Canva 调用。要求：连接 Canva 账号后使用；批量创建需要符合条件的 Canva Enterprise 套餐。想进一步精修时，可在 Canva 强大的编辑器中打开设计。",
+    "privacyPolicyURL": "https://www.canva.com/policies/privacy-policy/",
+    "shortDescription": "创建、评审与编辑设计",
+    "supportURL": "https://www.canva.com/help/contact-us/",
+    "termsOfServiceURL": "https://www.canva.com/policies/terms-of-use/",
+    "websiteURL": "https://www.canva.com"
+  },
+  "name": "canva",
+  "skills": "./skills",
+  "version": "14.0.0"
+}

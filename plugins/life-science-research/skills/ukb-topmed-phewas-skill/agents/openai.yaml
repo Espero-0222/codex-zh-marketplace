@@ -1,0 +1,3 @@
+interface:
+  display_name: "UKB-TOPMed PheWAS"
+  short_description: "获取 UKB-TOPMed 表型组关联摘要。"

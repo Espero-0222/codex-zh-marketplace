@@ -1,0 +1,3 @@
+interface:
+  display_name: "Ensembl"
+  short_description: "获取 Ensembl 基因与变异摘要。"

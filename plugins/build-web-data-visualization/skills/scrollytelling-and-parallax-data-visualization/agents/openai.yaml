@@ -1,0 +1,5 @@
+interface:
+  display_name: "滚动叙事与视差可视化"
+  short_description: "设计视差滚动与滚动叙事可视化。"
+policy:
+  allow_implicit_invocation: false

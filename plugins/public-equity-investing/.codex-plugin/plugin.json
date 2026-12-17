@@ -1,0 +1,63 @@
+{
+  "name": "public-equity-investing",
+  "version": "0.1.31",
+  "description": "公开股票基金经理级研究、多空观点、财报分析、ETF/指数尽调与投资备忘录。",
+  "author": {
+    "name": "OpenAI"
+  },
+  "homepage": "https://github.com/openai/oai-maintained-plugins/tree/main/plugins/public-equity-investing",
+  "repository": "https://github.com/openai/oai-maintained-plugins/tree/main/plugins/public-equity-investing",
+  "license": "Proprietary",
+  "keywords": [
+    "public-equity-investing",
+    "factset",
+    "morningstar",
+    "lseg",
+    "s&p global",
+    "pitchbook",
+    "quartr",
+    "alpaca",
+    "daloopa",
+    "public-equity",
+    "listed-equities",
+    "equity-research",
+    "long-only",
+    "hedge-fund",
+    "long-short",
+    "earnings",
+    "valuation",
+    "catalysts",
+    "investment-memo",
+    "etf-index-diligence",
+    "benchmark-relative-equity",
+    "sell-side-research",
+    "public-equity-diligence",
+    "portfolio-manager"
+  ],
+  "skills": "./skills/",
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "公开股票投资",
+    "shortDescription": "公开股票投研、多空、财报、ETF/指数尽调与备忘录",
+    "longDescription": "面向公开股票投资的专业工作流，覆盖研究、财报、估值、投资论点、催化剂和组合管理。",
+    "developerName": "OpenAI",
+    "category": "Finance",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/row-privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/row-terms-of-use/",
+    "defaultPrompt": [
+      "Build a deep NVIDIA pre-earnings preview: expectations, KPIs, margin debates, scenarios, and management questions.",
+      "Create a Disney long/short pitch: streaming, parks, ESPN, capital allocation, valuation, catalysts, and downside risks.",
+      "Build a Tesla catalyst and valuation brief: recent news, expectations, key debates, scenarios, risks, and an investment view."
+    ],
+    "brandColor": "#04B84C",
+    "composerIcon": "./assets/composerIcon.svg",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}

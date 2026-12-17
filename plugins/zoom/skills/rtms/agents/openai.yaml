@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 实时媒体流"
+  short_description: "用于 RTMS 实时媒体流。"
+policy:
+  allow_implicit_invocation: false

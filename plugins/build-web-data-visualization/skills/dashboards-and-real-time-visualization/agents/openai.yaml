@@ -1,0 +1,5 @@
+interface:
+  display_name: "仪表盘与实时可视化"
+  short_description: "设计仪表盘与实时可视化系统。"
+policy:
+  allow_implicit_invocation: false

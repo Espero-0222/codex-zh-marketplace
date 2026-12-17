@@ -1,0 +1,42 @@
+{
+  "name": "coderabbit",
+  "version": "1.1.4",
+  "description": "由 CodeRabbit 驱动的 AI 代码审查，直接在 Codex 中使用。",
+  "author": {
+    "name": "CodeRabbit AI",
+    "email": "support@coderabbit.ai",
+    "url": "https://coderabbit.ai"
+  },
+  "homepage": "https://docs.coderabbit.ai/cli/overview",
+  "repository": "https://github.com/coderabbitai/codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "ai",
+    "coderabbit",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CodeRabbit",
+    "shortDescription": "对当前改动运行 AI 代码审查",
+    "longDescription": "在 Codex 中运行 CodeRabbit 审查工作流，查看差异、呈现可执行的发现，并将审查结果转化为后续修复。",
+    "developerName": "CodeRabbit",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://coderabbit.ai",
+    "privacyPolicyURL": "https://www.coderabbit.ai/privacy-policy",
+    "termsOfServiceURL": "https://www.coderabbit.ai/terms-of-service",
+    "brandColor": "#FF570A",
+    "composerIcon": "./assets/coderabbit-small.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png",
+    "defaultPrompt": [
+      "Review my current changes and provide feedback"
+    ],
+    "screenshots": []
+  }
+}

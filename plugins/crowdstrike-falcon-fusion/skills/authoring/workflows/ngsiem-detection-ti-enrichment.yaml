@@ -1,0 +1,475 @@
+# This is an exported workflow.
+# Workflow: NG-SIEM Detection Threat Intel Enrichment
+# Category: threat-intel / ngsiem-detection-response
+#
+# Fires on any Next-Gen SIEM detection (Signal trigger, event:
+# Investigatable/NGSIEM), hydrates the full detection context with an Event
+# Query (joined on Ngsiem.alert.id, dropping the correlation-rule meta-event),
+# extracts user/host/domain/url/file-hash/ip indicators, and fans out
+# VirusTotal Cloud HTTP Request enrichment for domain, URL, file hash, and IP
+# in parallel (gated on each indicator being present). VirusTotal is used for
+# every indicator type here; DomainTools Iris Investigate is a Store *plugin*
+# action (compound id, requires a console-configured config_id) and can be
+# swapped in for the domain branch once that credential exists in the target
+# CID - see the comment on DomainHTTPRequest below. Neither VirusTotal nor
+# DomainTools has a username or hostname reputation lookup, so the host branch
+# uses Falcon's own context instead: Device Query + Get device details, native
+# actions with no credential to attach. A host with no Falcon sensor skips the
+# lookup and leaves that context empty in the summary. The user name is carried
+# into the summary as is. If the CID has Falcon Identity Protection, add a
+# user branch with Get user identity context (id
+# 19c7e2af0a24f468be7797fe180c8329, version_constraint ~1) on username; it's
+# left out here because a CID without Identity Protection can't import a
+# workflow that uses it, and the import fails with no reason given.
+#
+# The hydration query returns every event behind the detection (hundreds for
+# some rules), and those events use normalized field names such as source.ip,
+# host.hostname, and user.name. The query maps each indicator onto one flat name
+# with coalesce() (falling back to the legacy UserName/HostName/... names) and
+# collapses the events to a single row with groupBy, so results[0] holds the
+# first value found for each indicator rather than whatever the first event had.
+#
+# All four HTTP actions are authored credential-less (Authentication = "None")
+# per the console-credential boundary - attach a VirusTotal API key to each
+# after import: action -> Authentication -> Create new -> API key -> Header ->
+# x-apikey -> Test -> Schema builder -> Save.
+name: NG-SIEM Detection Threat Intel Enrichment
+description: Triggers on a Next-Gen SIEM detection, hydrates it with an Event Query, extracts user/host/domain/url/file-hash/ip indicators, enriches domain/url/file-hash/ip in parallel via VirusTotal Cloud HTTP Requests and the host via Falcon device details, summarizes all findings with Charlotte AI, and emails an HTML report.
+trigger:
+    next:
+        - InitEnrichmentVariable
+    name: NG-SIEM Detection
+    event: Investigatable/NGSIEM
+    type: Signal
+    version_constraint: ~1
+actions:
+    InitEnrichmentVariable:
+        id: 702d15788dbbffdf0b68d8e2f3599aa4
+        class: CreateVariable
+        name: Create variable - Initialize enrichment context
+        next:
+            - HydrateDetection
+        properties:
+            variable_schema:
+                type: object
+                properties:
+                    user_name:
+                        type: string
+                    host_name:
+                        type: string
+                    domain_name:
+                        type: string
+                    url:
+                        type: string
+                    file_hash:
+                        type: string
+                    ip_address:
+                        type: string
+                    domain_enrichment:
+                        type: string
+                    url_enrichment:
+                        type: string
+                    hash_enrichment:
+                        type: string
+                    ip_enrichment:
+                        type: string
+                    host_context:
+                        type: string
+        version_constraint: ~1
+    HydrateDetection:
+        id: cdf5c3e0d69f156eaaf56c1f5d3f1b66
+        class: Inline.QueryEvent
+        name: Query event - Hydrate NG-SIEM detection
+        next:
+            - ExtractIndicators
+        properties:
+            detection_id: ${data['Trigger.Detection.DetectionID']}
+            logscale_search_start_time: 7 days
+            output_files_only: false
+            workflow_csv_header_fields: []
+            workflow_export_event_query_results_to_csv: false
+        inline_configuration:
+            config:
+                description: Hydrate the NG-SIEM detection by its composite detection ID, dropping the correlation-rule meta-event, and reduce its events to one row of indicators.
+                end: now
+                repo_or_view: search-all
+                search_name: Hydrate NG-SIEM detection
+                search_query: "#repo=xdr_indicatorsrepo Ngsiem.alert.id=?detection_id | xdr_type != correlation-rule-detection | report_name != * | user_name := coalesce([user.name, UserName]) | host_name := coalesce([host.hostname, HostName]) | domain_name := coalesce([dns.question.name, DomainName]) | url := coalesce([url.original, Url]) | file_hash := coalesce([process.hash.sha256, file.hash.sha256, FileHash]) | ip_address := coalesce([source.ip, destination.ip, IpAddress]) | groupBy([Ngsiem.alert.id], function=[collect(user_name, limit=1), collect(host_name, limit=1), collect(domain_name, limit=1), collect(url, limit=1), collect(file_hash, limit=1), collect(ip_address, limit=1)])"
+                search_query_args:
+                    detection_id: '*'
+                start: 7d
+                tags: []
+            input_schema:
+                $schema: https://json-schema.org/draft-07/schema
+                type: object
+                description: Generated request schema
+                required:
+                    - detection_id
+                properties:
+                    detection_id:
+                        type: string
+                        title: Detection ID
+                        default: '*'
+        version_constraint: ~1
+    ExtractIndicators:
+        id: 6c6eab39063fa3b72d98c82af60deb8a
+        class: UpdateVariable
+        name: Update variable - Extract indicators from hydrated detection
+        next:
+            - host_present
+            - domain_present
+            - url_present
+            - hash_present
+            - ip_present
+        properties:
+            WorkflowCustomVariable:
+                user_name: "${data['HydrateDetection.results'].size() > 0 ? data['HydrateDetection.results'][0].user_name.orValue('') : ''}"
+                host_name: "${data['HydrateDetection.results'].size() > 0 ? data['HydrateDetection.results'][0].host_name.orValue('') : ''}"
+                domain_name: "${data['HydrateDetection.results'].size() > 0 ? data['HydrateDetection.results'][0].domain_name.orValue('') : ''}"
+                url: "${data['HydrateDetection.results'].size() > 0 ? data['HydrateDetection.results'][0].url.orValue('') : ''}"
+                file_hash: "${data['HydrateDetection.results'].size() > 0 ? data['HydrateDetection.results'][0].file_hash.orValue('') : ''}"
+                ip_address: "${data['HydrateDetection.results'].size() > 0 ? data['HydrateDetection.results'][0].ip_address.orValue('') : ''}"
+        version_constraint: ~1
+    DomainHTTPRequest:
+        id: 1ba474f407d9228fc8fa02cdce8ae8ef
+        class: Inline.HTTPRequest
+        name: Cloud HTTP Request - VirusTotal Domain Enrichment
+        next:
+            - UpdateDomainEnrichment
+        inline_configuration:
+            output_schema:
+                $schema: https://json-schema.org/draft-07/schema
+                type: object
+                properties:
+                    data:
+                        type: object
+                        properties:
+                            id:
+                                type: string
+                            attributes:
+                                type: object
+                                properties:
+                                    reputation:
+                                        type: integer
+                                    categories:
+                                        type: object
+                                    last_analysis_stats:
+                                        type: object
+                                        properties:
+                                            malicious:
+                                                type: integer
+                                            suspicious:
+                                                type: integer
+                                            harmless:
+                                                type: integer
+                                            undetected:
+                                                type: integer
+        properties:
+            http_transaction:
+                request_http_method: GET
+                request_url: "https://www.virustotal.com/api/v3/domains/${data['WorkflowCustomVariable.domain_name']}"
+                request_content_type: NONE
+                request_headers: {}
+                request_body: '{}'
+                _cs_inline_output_schema: '{"$schema":"https://json-schema.org/draft-07/schema","type":"object","properties":{"data":{"type":"object","properties":{"id":{"type":"string"},"attributes":{"type":"object","properties":{"reputation":{"type":"integer"},"categories":{"type":"object"},"last_analysis_stats":{"type":"object","properties":{"malicious":{"type":"integer"},"suspicious":{"type":"integer"},"harmless":{"type":"integer"},"undetected":{"type":"integer"}}}}}}}}}'
+        version_constraint: ~1
+    UpdateDomainEnrichment:
+        id: 6c6eab39063fa3b72d98c82af60deb8a
+        class: UpdateVariable
+        name: Update variable - Store domain enrichment
+        next:
+            - SummarizeEnrichment
+        properties:
+            WorkflowCustomVariable:
+                domain_enrichment: "Domain: ${data['WorkflowCustomVariable.domain_name']} | Reputation: ${data['DomainHTTPRequest.data.attributes.reputation']} | Malicious: ${data['DomainHTTPRequest.data.attributes.last_analysis_stats.malicious']} | Suspicious: ${data['DomainHTTPRequest.data.attributes.last_analysis_stats.suspicious']}"
+        version_constraint: ~1
+    HashHTTPRequest:
+        id: 1ba474f407d9228fc8fa02cdce8ae8ef
+        class: Inline.HTTPRequest
+        name: Cloud HTTP Request - VirusTotal File Hash Enrichment
+        next:
+            - UpdateHashEnrichment
+        inline_configuration:
+            output_schema:
+                $schema: https://json-schema.org/draft-07/schema
+                type: object
+                properties:
+                    data:
+                        type: object
+                        properties:
+                            id:
+                                type: string
+                            attributes:
+                                type: object
+                                properties:
+                                    reputation:
+                                        type: integer
+                                    type_description:
+                                        type: string
+                                    meaningful_name:
+                                        type: string
+                                    last_analysis_stats:
+                                        type: object
+                                        properties:
+                                            malicious:
+                                                type: integer
+                                            suspicious:
+                                                type: integer
+                                            harmless:
+                                                type: integer
+                                            undetected:
+                                                type: integer
+        properties:
+            http_transaction:
+                request_http_method: GET
+                request_url: "https://www.virustotal.com/api/v3/files/${data['WorkflowCustomVariable.file_hash']}"
+                request_content_type: NONE
+                request_headers: {}
+                request_body: '{}'
+                _cs_inline_output_schema: '{"$schema":"https://json-schema.org/draft-07/schema","type":"object","properties":{"data":{"type":"object","properties":{"id":{"type":"string"},"attributes":{"type":"object","properties":{"reputation":{"type":"integer"},"type_description":{"type":"string"},"meaningful_name":{"type":"string"},"last_analysis_stats":{"type":"object","properties":{"malicious":{"type":"integer"},"suspicious":{"type":"integer"},"harmless":{"type":"integer"},"undetected":{"type":"integer"}}}}}}}}}'
+        version_constraint: ~1
+    UpdateHashEnrichment:
+        id: 6c6eab39063fa3b72d98c82af60deb8a
+        class: UpdateVariable
+        name: Update variable - Store file hash enrichment
+        next:
+            - SummarizeEnrichment
+        properties:
+            WorkflowCustomVariable:
+                hash_enrichment: "File hash: ${data['WorkflowCustomVariable.file_hash']} | Name: ${data['HashHTTPRequest.data.attributes.meaningful_name']} | Type: ${data['HashHTTPRequest.data.attributes.type_description']} | Malicious: ${data['HashHTTPRequest.data.attributes.last_analysis_stats.malicious']} | Suspicious: ${data['HashHTTPRequest.data.attributes.last_analysis_stats.suspicious']}"
+        version_constraint: ~1
+    IPHTTPRequest:
+        id: 1ba474f407d9228fc8fa02cdce8ae8ef
+        class: Inline.HTTPRequest
+        name: Cloud HTTP Request - VirusTotal IP Enrichment
+        next:
+            - UpdateIPEnrichment
+        inline_configuration:
+            output_schema:
+                $schema: https://json-schema.org/draft-07/schema
+                type: object
+                properties:
+                    data:
+                        type: object
+                        properties:
+                            id:
+                                type: string
+                            attributes:
+                                type: object
+                                properties:
+                                    reputation:
+                                        type: integer
+                                    country:
+                                        type: string
+                                    as_owner:
+                                        type: string
+                                    last_analysis_stats:
+                                        type: object
+                                        properties:
+                                            malicious:
+                                                type: integer
+                                            suspicious:
+                                                type: integer
+                                            harmless:
+                                                type: integer
+                                            undetected:
+                                                type: integer
+        properties:
+            http_transaction:
+                request_http_method: GET
+                request_url: "https://www.virustotal.com/api/v3/ip_addresses/${data['WorkflowCustomVariable.ip_address']}"
+                request_content_type: NONE
+                request_headers: {}
+                request_body: '{}'
+                _cs_inline_output_schema: '{"$schema":"https://json-schema.org/draft-07/schema","type":"object","properties":{"data":{"type":"object","properties":{"id":{"type":"string"},"attributes":{"type":"object","properties":{"reputation":{"type":"integer"},"country":{"type":"string"},"as_owner":{"type":"string"},"last_analysis_stats":{"type":"object","properties":{"malicious":{"type":"integer"},"suspicious":{"type":"integer"},"harmless":{"type":"integer"},"undetected":{"type":"integer"}}}}}}}}}'
+        version_constraint: ~1
+    UpdateIPEnrichment:
+        id: 6c6eab39063fa3b72d98c82af60deb8a
+        class: UpdateVariable
+        name: Update variable - Store IP enrichment
+        next:
+            - SummarizeEnrichment
+        properties:
+            WorkflowCustomVariable:
+                ip_enrichment: "IP: ${data['WorkflowCustomVariable.ip_address']} | Owner: ${data['IPHTTPRequest.data.attributes.as_owner']} | Country: ${data['IPHTTPRequest.data.attributes.country']} | Reputation: ${data['IPHTTPRequest.data.attributes.reputation']} | Malicious: ${data['IPHTTPRequest.data.attributes.last_analysis_stats.malicious']} | Suspicious: ${data['IPHTTPRequest.data.attributes.last_analysis_stats.suspicious']}"
+        version_constraint: ~1
+    URLSubmitHTTPRequest:
+        id: 1ba474f407d9228fc8fa02cdce8ae8ef
+        class: Inline.HTTPRequest
+        name: Cloud HTTP Request - VirusTotal URL Submission
+        next:
+            - URLAnalysisHTTPRequest
+        inline_configuration:
+            output_schema:
+                $schema: https://json-schema.org/draft-07/schema
+                type: object
+                properties:
+                    data:
+                        type: object
+                        properties:
+                            id:
+                                type: string
+        properties:
+            http_transaction:
+                request_http_method: POST
+                request_url: https://www.virustotal.com/api/v3/urls
+                request_content_type: JSON
+                request_headers: {}
+                request_body: "{\"url\": \"${data['WorkflowCustomVariable.url']}\"}"
+                _cs_inline_output_schema: '{"$schema":"https://json-schema.org/draft-07/schema","type":"object","properties":{"data":{"type":"object","properties":{"id":{"type":"string"}}}}}'
+        version_constraint: ~1
+    URLAnalysisHTTPRequest:
+        id: 1ba474f407d9228fc8fa02cdce8ae8ef
+        class: Inline.HTTPRequest
+        name: Cloud HTTP Request - VirusTotal URL Analysis Result
+        next:
+            - UpdateURLEnrichment
+        inline_configuration:
+            output_schema:
+                $schema: https://json-schema.org/draft-07/schema
+                type: object
+                properties:
+                    data:
+                        type: object
+                        properties:
+                            attributes:
+                                type: object
+                                properties:
+                                    status:
+                                        type: string
+                                    stats:
+                                        type: object
+                                        properties:
+                                            malicious:
+                                                type: integer
+                                            suspicious:
+                                                type: integer
+                                            harmless:
+                                                type: integer
+                                            undetected:
+                                                type: integer
+        properties:
+            http_transaction:
+                request_http_method: GET
+                request_url: "https://www.virustotal.com/api/v3/analyses/${data['URLSubmitHTTPRequest.data.id']}"
+                request_content_type: NONE
+                request_headers: {}
+                request_body: '{}'
+                _cs_inline_output_schema: '{"$schema":"https://json-schema.org/draft-07/schema","type":"object","properties":{"data":{"type":"object","properties":{"attributes":{"type":"object","properties":{"status":{"type":"string"},"stats":{"type":"object","properties":{"malicious":{"type":"integer"},"suspicious":{"type":"integer"},"harmless":{"type":"integer"},"undetected":{"type":"integer"}}}}}}}}}'
+        version_constraint: ~1
+    UpdateURLEnrichment:
+        id: 6c6eab39063fa3b72d98c82af60deb8a
+        class: UpdateVariable
+        name: Update variable - Store URL enrichment
+        next:
+            - SummarizeEnrichment
+        properties:
+            WorkflowCustomVariable:
+                url_enrichment: "URL: ${data['WorkflowCustomVariable.url']} | Status: ${data['URLAnalysisHTTPRequest.data.attributes.status']} | Malicious: ${data['URLAnalysisHTTPRequest.data.attributes.stats.malicious']} | Suspicious: ${data['URLAnalysisHTTPRequest.data.attributes.stats.suspicious']}"
+        version_constraint: ~1
+    HostDeviceQuery:
+        id: 68ffa99af40c84b36462daa076f535d0
+        name: Device Query - Find the detection's host by hostname
+        next:
+            - host_found
+        properties:
+            hostnames:
+                - ${data['WorkflowCustomVariable.host_name']}
+        version_constraint: ~1
+    GetHostDetails:
+        id: 6265dc947cc2252f74a5f25261ac36a9
+        name: Get device details - Host context
+        next:
+            - UpdateHostContext
+        properties:
+            device_id: ${data['HostDeviceQuery.devices'][0]}
+        version_constraint: ~1
+    UpdateHostContext:
+        id: 6c6eab39063fa3b72d98c82af60deb8a
+        class: UpdateVariable
+        name: Update variable - Store host context
+        next:
+            - SummarizeEnrichment
+        properties:
+            WorkflowCustomVariable:
+                host_context: "Host: ${data['GetHostDetails.Hostname']} | Platform: ${data['GetHostDetails.PlatformName']} ${data['GetHostDetails.OSVersion']} | Status: ${data['GetHostDetails.Status']} | Last seen: ${data['GetHostDetails.LastSeen']} | Last login user: ${data['GetHostDetails.LastLoginUser']} | Local IP: ${data['GetHostDetails.LocalIP']}"
+        version_constraint: ~1
+    SummarizeEnrichment:
+        id: bdfecafafdb44919a458fcf51d6b93a7_98dec86072334d24b37dd798098cfd63
+        name: Charlotte AI - LLM Completion - Summarize threat intel enrichment
+        next:
+            - SendEmail
+        properties:
+            data_to_include:
+                - "Detection: ${data['Trigger.Detection.Name']} (ID ${data['Trigger.Detection.DetectionID']}), Severity ${data['Trigger.Detection.Severity']}"
+                - "User: ${data['WorkflowCustomVariable.user_name']}"
+                - "Host: ${data['WorkflowCustomVariable.host_name']}"
+                - "Host context: ${data['WorkflowCustomVariable.host_context']}"
+                - "Domain enrichment: ${data['WorkflowCustomVariable.domain_enrichment']}"
+                - "URL enrichment: ${data['WorkflowCustomVariable.url_enrichment']}"
+                - "File hash enrichment: ${data['WorkflowCustomVariable.hash_enrichment']}"
+                - "IP enrichment: ${data['WorkflowCustomVariable.ip_enrichment']}"
+            model_name: Claude Sonnet 4
+            temperature: 0
+            user_prompt: "You are a CrowdStrike threat analyst. Summarize this NG-SIEM detection and its threat intelligence enrichment results across all providers (VirusTotal domain/URL/file-hash/IP lookups, plus Falcon device context for the host). Call out the affected user and host and what the host context adds (platform, status, last login), note which indicators were malicious/suspicious versus clean, and give an overall risk assessment with recommended next steps. Be concise and actionable. Respond with raw HTML only (headings, lists, bold) - do NOT wrap the response in markdown code fences such as ```html."
+        version_constraint: ~0
+    SendEmail:
+        id: 07413ef9ba7c47bf5a242799f59902cc
+        name: Send email - NG-SIEM detection threat intel summary
+        properties:
+            to:
+                - soc-team@crowdstrike.com
+            subject: "[Falcon Fusion] NG-SIEM Detection Threat Intel Summary - ${data['Trigger.Detection.Name']}"
+            msg: "<html><body>${data['SummarizeEnrichment.FaaS.nlpassistantapi.llminvocator_handler.completion']}</body></html>"
+            msg_type: html
+        version_constraint: ~1
+conditions:
+    host_present:
+        next:
+            - HostDeviceQuery
+        cel_expression: "data['WorkflowCustomVariable.host_name'] != null && data['WorkflowCustomVariable.host_name'] != ''"
+        display:
+            - Host indicator present
+        else:
+            - SummarizeEnrichment
+    host_found:
+        next:
+            - GetHostDetails
+        cel_expression: "data[?'HostDeviceQuery.devices'].orValue([]).size() > 0"
+        display:
+            - Host has a Falcon sensor
+        else:
+            - SummarizeEnrichment
+    domain_present:
+        next:
+            - DomainHTTPRequest
+        cel_expression: "data['WorkflowCustomVariable.domain_name'] != null && data['WorkflowCustomVariable.domain_name'] != ''"
+        display:
+            - Domain indicator present
+        else:
+            - SummarizeEnrichment
+    url_present:
+        next:
+            - URLSubmitHTTPRequest
+        cel_expression: "data['WorkflowCustomVariable.url'] != null && data['WorkflowCustomVariable.url'] != ''"
+        display:
+            - URL indicator present
+        else:
+            - SummarizeEnrichment
+    hash_present:
+        next:
+            - HashHTTPRequest
+        cel_expression: "data['WorkflowCustomVariable.file_hash'] != null && data['WorkflowCustomVariable.file_hash'] != ''"
+        display:
+            - File hash indicator present
+        else:
+            - SummarizeEnrichment
+    ip_present:
+        next:
+            - IPHTTPRequest
+        cel_expression: "data['WorkflowCustomVariable.ip_address'] != null && data['WorkflowCustomVariable.ip_address'] != ''"
+        display:
+            - IP indicator present
+        else:
+            - SummarizeEnrichment
+output_fields: []

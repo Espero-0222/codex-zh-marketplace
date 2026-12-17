@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 会议 SDK - Linux 开发"
+  short_description: "用于 Linux C++ 无头会议机器人。"
+policy:
+  allow_implicit_invocation: false

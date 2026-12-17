@@ -1,0 +1,53 @@
+{
+  "name": "ngs-analysis",
+  "version": "1.0.3",
+  "description": "面向 BCL、FASTQ、DNA 变异、RNA-seq、单细胞、表观基因组、扩增子和宏基因组分析的引导式 NGS 录入、本地执行与公共流程路由，并为高风险实验分支提供更深入的决策技能。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://openai.com/",
+  "repository": "https://github.com/openai/openai",
+  "license": "MIT",
+  "keywords": [
+    "ngs",
+    "sequencing",
+    "bioinformatics",
+    "fastq",
+    "bcl",
+    "rnaseq",
+    "scrnaseq",
+    "variant-calling",
+    "atacseq",
+    "chipseq",
+    "microbiome",
+    "metagenomics",
+    "pipeline-routing",
+    "nextflow",
+    "nf-core"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "生命科学 NGS 分析",
+    "shortDescription": "测序分析的引导式 NGS 路由与本地执行",
+    "longDescription": "面向下一代测序工作流的引导式录入、路由与执行插件。它帮助 Codex 检查本地测序输入，只询问缺失的实验类型问题，优先选择公共或可免费安装的运行时软件包，在安装前检查工具是否可用，并执行受支持的本地工作流，输出验证结果、日志、清单、质控报告和产物索引。包含 BCL 解复用、FASTQ 质控执行与解读、胚系/体细胞/UMI panel DNA 变异、bulk RNA-seq 计数与差异表达、ATAC-seq、ChIP-seq/CUT&RUN/CUT&Tag，以及计数后 scRNA-seq 质控等更深入的决策技能。",
+    "developerName": "OpenAI",
+    "category": "Education & Research",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/terms-of-use/",
+    "defaultPrompt": [
+      "Guide me through the minimum required NGS analysis questions, inspect available BCL/FASTQ files or count matrices, choose the right public pipeline or deeper assay-specific skill, check whether required tools already exist, and execute supported local workflows with pre-execution validation and artifact capture."
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/app-icon.png",
+    "logo": "./assets/app-icon.png",
+    "screenshots": []
+  }
+}

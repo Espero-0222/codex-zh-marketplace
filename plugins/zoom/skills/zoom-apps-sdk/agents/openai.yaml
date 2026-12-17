@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Apps SDK"
+  short_description: "用于 Zoom Apps SDK。"
+policy:
+  allow_implicit_invocation: false

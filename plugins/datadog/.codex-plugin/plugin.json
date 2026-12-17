@@ -1,0 +1,28 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Datadog"
+  },
+  "description": "仅面向 US1 客户。使用自然语言直接在对话中分析、调查并处理 Datadog 遥测数据，询问生产应用情况，识别、可视化并修复关键服务问题，运行智能体循环以维持良好的可观测性和服务管理状态。",
+  "interface": {
+    "capabilities": [],
+    "category": "Developer Tools",
+    "composerIcon": "./assets/composer-icon.png",
+    "defaultPrompt": [
+      "Show me a breakdown of log volume by service.",
+      "Show me average CPU usage for my top 10 services for the past 6 hours.",
+      "Where are my users coming from? Show me a chart by country."
+    ],
+    "developerName": "Datadog",
+    "displayName": "Datadog（预览版）",
+    "logo": "./assets/logo.png",
+    "longDescription": "仅面向 US1 客户。使用自然语言直接在对话中分析、调查并处理 Datadog 遥测数据，询问生产应用情况，识别、可视化并修复关键服务问题，运行智能体循环以维持良好的可观测性和服务管理状态。",
+    "privacyPolicyURL": "https://www.datadoghq.com/legal/privacy/",
+    "shortDescription": "搜索并处理你的数据",
+    "supportURL": "https://www.datadoghq.com/support/",
+    "termsOfServiceURL": "https://www.datadoghq.com/legal/terms/2024-10-25/",
+    "websiteURL": "https://www.datadoghq.com"
+  },
+  "name": "datadog",
+  "version": "10.0.0"
+}

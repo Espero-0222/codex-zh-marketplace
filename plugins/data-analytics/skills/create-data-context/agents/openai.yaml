@@ -1,0 +1,6 @@
+interface:
+  display_name: "创建数据上下文"
+  short_description: "创建可复用的数据上下文与语义层。"
+  default_prompt: "Create reusable data context or a semantic layer from my metric docs, tables, dashboards, or source notes."
+policy:
+  allow_implicit_invocation: true

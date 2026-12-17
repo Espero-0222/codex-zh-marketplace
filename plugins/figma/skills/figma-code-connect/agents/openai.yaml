@@ -1,0 +1,3 @@
+interface:
+  display_name: "Figma Code Connect"
+  short_description: "创建并维护将 Figma 组件映射到代码片段的 Code Connect 模板文件。"

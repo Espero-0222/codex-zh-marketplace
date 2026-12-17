@@ -1,0 +1,6 @@
+interface:
+  display_name: "知识捕获"
+  short_description: "将对话整理为结构化的 Notion 页面。"
+  icon_small: "./assets/notion-small.svg"
+  icon_large: "./assets/notion.png"
+  default_prompt: "Capture this conversation into structured Notion pages with decisions, action items, and owners when known."

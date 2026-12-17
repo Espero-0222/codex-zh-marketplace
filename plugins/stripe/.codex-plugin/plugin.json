@@ -1,0 +1,29 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Stripe"
+  },
+  "description": "直接在对话中创建商品、价格和支付链接，查询并管理支付、订阅、发票、退款、争议和客户，搜索 Stripe 文档并获得集成建议，从而更快地开发和调试支付集成。",
+  "interface": {
+    "capabilities": [],
+    "category": "Finance",
+    "composerIcon": "./assets/logo.png",
+    "defaultPrompt": [
+      "Show me the list of my customers",
+      "Show me what products I have",
+      "Tell me the prices I have created"
+    ],
+    "developerName": "Stripe",
+    "displayName": "Stripe",
+    "logo": "./assets/logo.png",
+    "longDescription": "直接在对话中创建商品、价格和支付链接，查询并管理支付、订阅、发票、退款、争议和客户，搜索 Stripe 文档并获得集成建议，从而更快地开发和调试支付集成。",
+    "privacyPolicyURL": "https://stripe.com/privacy",
+    "shortDescription": "收款并增长营收",
+    "supportURL": "https://support.stripe.com",
+    "termsOfServiceURL": "https://stripe.com/legal/ssa",
+    "websiteURL": "https://stripe.com"
+  },
+  "name": "stripe",
+  "skills": "./skills",
+  "version": "7.0.0"
+}

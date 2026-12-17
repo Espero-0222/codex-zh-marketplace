@@ -1,0 +1,3 @@
+interface:
+  display_name: "位点-基因映射"
+  short_description: "将 GWAS 位点映射到排序候选基因。"

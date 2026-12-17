@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 虚拟助手 SDK - Web"
+  short_description: "用于 Web 嵌入的虚拟助手 SDK。"
+policy:
+  allow_implicit_invocation: false

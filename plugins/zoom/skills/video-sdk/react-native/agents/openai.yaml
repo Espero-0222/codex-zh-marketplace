@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Video SDK（React Native）"
+  short_description: "用于构建 React Native 自定义移动视频。"
+policy:
+  allow_implicit_invocation: false

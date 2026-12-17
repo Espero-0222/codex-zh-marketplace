@@ -1,0 +1,3 @@
+interface:
+  display_name: "Satori"
+  short_description: "Satori 专家指南——将 HTML 和 CSS 转换为 SVG 的 Vercel 库。"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "改进技能"
+  short_description: "将 plugin-eval 的发现转化为改写说明。"

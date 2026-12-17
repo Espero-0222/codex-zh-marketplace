@@ -1,0 +1,3 @@
+interface:
+  display_name: "Genebass 基因负荷"
+  short_description: "获取 Genebass 基因负荷摘要。"

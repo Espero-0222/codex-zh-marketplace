@@ -1,0 +1,5 @@
+interface:
+  display_name: "统计与不确定性可视化"
+  short_description: "设计统计严谨、体现不确定性的可视化。"
+policy:
+  allow_implicit_invocation: false

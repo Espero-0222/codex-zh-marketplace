@@ -1,0 +1,3 @@
+interface:
+  display_name: "Figma 设计转代码"
+  short_description: "在调用 get_design_context 前加载，指导将 Figma 设计实现为代码。"

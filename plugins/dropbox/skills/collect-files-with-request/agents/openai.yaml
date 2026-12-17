@@ -1,0 +1,3 @@
+interface:
+  display_name: "Dropbox 文件收集请求"
+  short_description: "创建、查看和管理 Dropbox 文件请求以收集他人上传。"

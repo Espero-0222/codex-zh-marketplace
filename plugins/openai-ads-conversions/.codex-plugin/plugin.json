@@ -1,0 +1,42 @@
+{
+  "name": "openai-ads-conversions",
+  "version": "0.1.2",
+  "description": "配置 OpenAI Ads Measurement Pixel 及可选的 Conversions API 埋点。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://developers.openai.com/ads/",
+  "repository": "https://github.com/openai/oai-maintained-plugins/tree/main/plugins/openai-ads-conversions",
+  "license": "Proprietary",
+  "keywords": [
+    "openai-ads",
+    "ads",
+    "conversions",
+    "measurement-pixel",
+    "capi"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OpenAI 广告转化",
+    "shortDescription": "配置 OpenAI Ads Pixel 与 CAPI 跟踪",
+    "longDescription": "使用 OpenAI 广告转化指导 Codex 在仓库中添加或扩展 Measurement Pixel 与可选的 Conversions API 埋点，提供本地验证辅助，以及安全处理密钥、去重、归因上下文和配置报告指南。",
+    "developerName": "OpenAI",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://developers.openai.com/ads/",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/row-terms-of-use/",
+    "defaultPrompt": [
+      "Set up OpenAI Ads conversions tracking in this repository."
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "screenshots": []
+  }
+}

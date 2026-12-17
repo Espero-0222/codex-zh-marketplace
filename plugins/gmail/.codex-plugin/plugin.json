@@ -1,0 +1,45 @@
+{
+  "name": "gmail",
+  "version": "0.1.9",
+  "description": "通过已配置的 Gmail 应用连接器处理邮件。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://workspace.google.com/products/gmail/",
+  "repository": "https://github.com/openai/openai/tree/master/chatgpt/oai-maintained-plugins",
+  "license": "MIT",
+  "keywords": [
+    "gmail",
+    "email",
+    "google",
+    "google workspace",
+    "mail",
+    "inbox",
+    "threads",
+    "drafts"
+  ],
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "Gmail",
+    "shortDescription": "阅读并管理 Gmail",
+    "longDescription": "使用 Gmail 总结收件箱动态、起草回复并整理邮件线程。",
+    "developerName": "OpenAI",
+    "category": "Communication",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://workspace.google.com/products/gmail/",
+    "privacyPolicyURL": "https://policies.google.com/privacy",
+    "termsOfServiceURL": "https://policies.google.com/terms",
+    "defaultPrompt": [
+      "Summarize inbox, draft replies, or process email threads"
+    ],
+    "brandColor": "#EA4335",
+    "composerIcon": "./assets/gmail.png",
+    "logo": "./assets/gmail.png",
+    "screenshots": []
+  }
+}

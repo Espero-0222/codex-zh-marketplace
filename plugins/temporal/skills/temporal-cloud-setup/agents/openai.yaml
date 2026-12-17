@@ -1,0 +1,5 @@
+interface:
+  display_name: "Temporal Cloud 配置"
+  short_description: "配置 Temporal Cloud 并运行示例工作流。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,3 @@
+interface:
+  display_name: "GWAS Catalog"
+  short_description: "获取 GWAS Catalog 研究与关联摘要。"

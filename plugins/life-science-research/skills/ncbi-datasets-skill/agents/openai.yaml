@@ -1,0 +1,3 @@
+interface:
+  display_name: "NCBI Datasets"
+  short_description: "获取 NCBI Datasets 摘要。"

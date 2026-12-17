@@ -1,0 +1,3 @@
+interface:
+  display_name: "iOS App Intents"
+  short_description: "构建并调试 iOS App Intents 集成。"

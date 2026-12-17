@@ -1,0 +1,3 @@
+interface:
+  display_name: "NCC"
+  short_description: "@vercel/ncc 专家指南——将 Node.js 模块编译为单文件的命令行工具。"

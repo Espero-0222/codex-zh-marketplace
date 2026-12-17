@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daybreak 红队行动准备"
+  short_description: "准备可携带、经客户授权的红队交付材料。"
+  default_prompt: "Use $csr-prepare-campaign to scope an authorized local or explicitly approved remote HTTPS assessment, confirm its rules of engagement, and prepare a bounded campaign plus separate executor handoff without probing the target or execution host."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Stripe 应用开发"
+  short_description: "构建、修改或评审 Stripe App，涵盖 UI 扩展、认证、Webhook 与发布。"

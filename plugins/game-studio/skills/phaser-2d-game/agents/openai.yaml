@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phaser 2D 游戏"
+  short_description: "使用 Phaser 构建 2D 浏览器游戏。"
+  default_prompt: "Implement this 2D browser game with Phaser, TypeScript, and a clear gameplay architecture."

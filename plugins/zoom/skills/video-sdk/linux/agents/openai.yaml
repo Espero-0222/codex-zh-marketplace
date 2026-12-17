@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Video SDK - Linux 开发"
+  short_description: "用于 Linux C++ 无头机器人与原始音视频。"
+policy:
+  allow_implicit_invocation: false

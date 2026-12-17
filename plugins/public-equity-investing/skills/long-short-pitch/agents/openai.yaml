@@ -1,0 +1,5 @@
+interface:
+  display_name: "多空投资陈述"
+  short_description: "构建面向基金经理的交易陈述，含认知差、表达方式、催化剂与退出规则。"
+policy:
+  allow_implicit_invocation: false

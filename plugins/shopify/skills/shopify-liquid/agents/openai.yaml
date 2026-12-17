@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify Liquid"
+  short_description: "构建并验证 Liquid 主题。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-liquid to write, review, or validate Shopify theme code."

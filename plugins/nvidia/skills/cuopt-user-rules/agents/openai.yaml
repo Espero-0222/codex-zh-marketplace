@@ -1,0 +1,3 @@
+interface:
+  display_name: "cuOpt 用户规则"
+  short_description: "面向最终用户调用 NVIDIA cuOpt 的基础规则（路由、LP、MILP 等）。"

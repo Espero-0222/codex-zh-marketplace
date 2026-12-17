@@ -1,0 +1,3 @@
+interface:
+  display_name: "邮件"
+  short_description: "邮件发送集成指南——Resend 与 React Email 模板。"

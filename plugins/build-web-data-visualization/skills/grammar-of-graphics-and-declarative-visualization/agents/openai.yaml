@@ -1,0 +1,5 @@
+interface:
+  display_name: "图形语法与声明式可视化"
+  short_description: "使用声明式语法构建数据可视化。"
+policy:
+  allow_implicit_invocation: false

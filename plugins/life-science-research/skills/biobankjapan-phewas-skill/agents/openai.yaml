@@ -1,0 +1,3 @@
+interface:
+  display_name: "BioBank Japan PheWAS"
+  short_description: "获取 BioBank Japan 表型组关联摘要。"

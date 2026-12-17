@@ -1,0 +1,50 @@
+{
+  "name": "nvidia",
+  "version": "1.0.4",
+  "description": "NVIDIA 生态技能覆盖 GPU 加速、CUDA、AI 智能体、推理、机器人、物理 AI、Omniverse 和仿真，帮助你理解各组件、选择路径、验证环境并构建实用的 NVIDIA 驱动工作流。",
+  "author": {
+    "name": "NVIDIA",
+    "url": "https://github.com/NVIDIA/skills"
+  },
+  "homepage": "https://build.nvidia.com/skills/",
+  "repository": "https://github.com/NVIDIA/skills",
+  "license": "Apache-2.0 AND CC-BY-4.0",
+  "keywords": [
+    "nvidia",
+    "gpu",
+    "cuda",
+    "ai-agents",
+    "inference",
+    "llm-serving",
+    "robotics",
+    "simulation",
+    "omniverse",
+    "openusd",
+    "digital-twin",
+    "physical-ai",
+    "cad"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "NVIDIA",
+    "shortDescription": "为 NVIDIA AI、GPU、机器人、仿真和 3D 工作流提供引导式帮助",
+    "longDescription": "NVIDIA 生态技能覆盖 GPU 加速、CUDA、AI 智能体、推理、机器人、物理 AI、Omniverse 和仿真，帮助你理解各组件、选择路径、验证环境并构建实用的 NVIDIA 驱动工作流。",
+    "developerName": "NVIDIA",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "logo": "./assets/nvidia.png",
+    "composerIcon": "./assets/nvidia.png",
+    "brandColor": "#76b900",
+    "defaultPrompt": [
+      "Research NVIDIA CUDA-X for me and explain which libraries matter for simulation and robotics",
+      "How I could turn real-world driving footage into a 3D neural scene for simulation",
+      "Help me deploy a secure OpenClaw agent"
+    ],
+    "websiteURL": "https://www.nvidia.com/",
+    "privacyPolicyURL": "https://www.nvidia.com/en-us/about-nvidia/privacy-policy/",
+    "termsOfServiceURL": "https://www.nvidia.com/en-us/about-nvidia/terms-of-service/"
+  }
+}

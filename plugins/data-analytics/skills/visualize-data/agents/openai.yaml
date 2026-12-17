@@ -1,0 +1,6 @@
+interface:
+  display_name: "可视化数据"
+  short_description: "为分析工作设计并质检量化图表。"
+  default_prompt: "Design or QA quantitative charts with clear encodings, labels, comparisons, and reader-facing takeaways."
+policy:
+  allow_implicit_invocation: true

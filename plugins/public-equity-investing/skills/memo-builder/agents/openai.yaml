@@ -1,0 +1,5 @@
+interface:
+  display_name: "公开股票备忘录构建器"
+  short_description: "起草并评审正式备忘录、委员会记录、基金经理更新与研究笔记。"
+policy:
+  allow_implicit_invocation: false

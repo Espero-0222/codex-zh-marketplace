@@ -1,0 +1,3 @@
+interface:
+  display_name: "TPMI PheWAS"
+  short_description: "获取 TPMI 表型组关联摘要。"

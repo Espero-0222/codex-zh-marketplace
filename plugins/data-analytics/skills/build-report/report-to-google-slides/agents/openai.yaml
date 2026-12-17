@@ -1,0 +1,6 @@
+interface:
+  display_name: "报告转 Google Slides"
+  short_description: "将现有 HTML 分析报告转换为 Google Slides 演示文稿。"
+  default_prompt: "Convert an existing HTML analytics report into a concise Google Slides deck for stakeholders."
+policy:
+  allow_implicit_invocation: false

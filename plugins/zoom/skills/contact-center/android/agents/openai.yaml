@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 联络中心 SDK - Android"
+  short_description: "适用于 Android 的原生聊天/视频/ZVA/预约功能。"
+policy:
+  allow_implicit_invocation: false

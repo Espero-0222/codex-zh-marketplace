@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo CI/CD 工作流"
+  short_description: "为 Expo 项目编写并验证 EAS 工作流 YAML。"
+  default_prompt: "Use $expo-cicd-workflows when creating or editing .eas/workflows YAML, validating EAS workflow configuration, or answering questions about workflow triggers, jobs, runners, and expressions."

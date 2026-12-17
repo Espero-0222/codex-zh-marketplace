@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 联络中心 SDK - Web"
+  short_description: "面向 Web 的聊天/视频/活动功能。"
+policy:
+  allow_implicit_invocation: false

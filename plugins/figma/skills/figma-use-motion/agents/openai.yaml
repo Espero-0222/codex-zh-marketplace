@@ -1,0 +1,3 @@
+interface:
+  display_name: "Figma 动效工具"
+  short_description: "使用 use_figma 为 Figma 节点添加、编辑或检查动画。"

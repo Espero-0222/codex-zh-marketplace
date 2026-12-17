@@ -1,0 +1,5 @@
+interface:
+  display_name: "配置 Zoom OAuth"
+  short_description: "用于配置 OAuth。"
+policy:
+  allow_implicit_invocation: false

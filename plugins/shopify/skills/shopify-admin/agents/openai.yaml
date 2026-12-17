@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify 管理后台"
+  short_description: "生成并验证 Admin GraphQL。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-admin to write or explain a Shopify Admin GraphQL operation."

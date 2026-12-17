@@ -1,0 +1,5 @@
+interface:
+  display_name: "UCP"
+  short_description: "使用 UCP 查找、购买并跟踪商品。"
+  brand_color: "#008060"
+  default_prompt: "Use $ucp to find, compare, buy, or track products through UCP."

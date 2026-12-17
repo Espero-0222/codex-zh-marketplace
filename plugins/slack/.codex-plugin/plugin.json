@@ -1,0 +1,46 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "email": "support@openai.com",
+    "name": "Slack",
+    "url": "https://openai.com/"
+  },
+  "description": "通过已配置的 Slack 集成处理消息与频道。",
+  "homepage": "https://slack.com/",
+  "interface": {
+    "brandColor": "#611F69",
+    "brandColorDark": "#D896E0",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "category": "Communication",
+    "composerIcon": "./assets/composer-icon.png",
+    "defaultPrompt": [
+      "Summarize unread activity, draft replies, or prepare updates"
+    ],
+    "developerName": "Slack",
+    "displayName": "Slack",
+    "logo": "./assets/logo.png",
+    "longDescription": "使用 Slack 总结频道内容、起草消息并整理团队对话。",
+    "privacyPolicyURL": "https://slack.com/privacy-policy",
+    "screenshots": [],
+    "shortDescription": "阅读并管理 Slack",
+    "termsOfServiceURL": "https://slack.com/terms-of-service/user",
+    "websiteURL": "https://slack.com/"
+  },
+  "keywords": [
+    "slack",
+    "salesforce",
+    "chat",
+    "collaboration",
+    "messaging",
+    "channels",
+    "threads",
+    "workplace chat"
+  ],
+  "license": "MIT",
+  "name": "slack",
+  "repository": "https://github.com/openai/plugins",
+  "version": "0.1.7"
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "产品与业务分析"
+  short_description: "分析产品或业务数据以支持决策。"
+  default_prompt: "Analyze a product or business question with data-backed evidence, context, and a recommendation."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,26 @@
+{
+  "name": "consensus",
+  "version": "4.0.0",
+  "description": "从科学文献中搜索、综合并探索研究证据。",
+  "author": {
+    "name": "Consensus"
+  },
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "Consensus",
+    "shortDescription": "探索科学研究",
+    "longDescription": "从科学文献中搜索、综合并探索研究证据，帮助你基于同行评审研究回答问题。",
+    "developerName": "Consensus",
+    "category": "Education & Research",
+    "capabilities": [],
+    "websiteURL": "https://consensus.app",
+    "supportURL": "https://consensus.app/home/contact/",
+    "privacyPolicyURL": "https://consensus.app/home/privacy-policy/",
+    "termsOfServiceURL": "https://consensus.app/home/terms-of-service/",
+    "defaultPrompt": [
+      "Does bilingual education benefit cognitive development?",
+      "Are there interactions between atorvastatin and grapefruit juice?",
+      "Create a table comparing the environmental benefits, challenges, and costs"
+    ]
+  }
+}

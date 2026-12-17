@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify 商家入门"
+  short_description: "设置并连接 Shopify 商店。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-onboarding-merchant to set up or connect a Shopify store."

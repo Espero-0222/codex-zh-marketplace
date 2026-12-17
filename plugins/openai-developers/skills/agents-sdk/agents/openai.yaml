@@ -1,0 +1,3 @@
+interface:
+  display_name: "Agents SDK"
+  short_description: "构建并部署 OpenAI Agents SDK 应用。"

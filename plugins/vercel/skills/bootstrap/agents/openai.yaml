@@ -1,0 +1,3 @@
+interface:
+  display_name: "项目引导"
+  short_description: "面向依赖 Vercel 关联资源（数据库、认证等）的仓库提供项目引导编排。"

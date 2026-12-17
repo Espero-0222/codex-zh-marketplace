@@ -1,0 +1,6 @@
+interface:
+  display_name: "分享"
+  short_description: "部署可运行的原型并返回可分享链接。"
+  default_prompt: "Share my runnable prototype."
+policy:
+  allow_implicit_invocation: false

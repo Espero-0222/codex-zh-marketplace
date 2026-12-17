@@ -1,0 +1,5 @@
+interface:
+  display_name: "开始使用 Zoom"
+  short_description: "用于开始 Zoom 开发。"
+policy:
+  allow_implicit_invocation: false

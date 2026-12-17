@@ -1,0 +1,4 @@
+interface:
+  display_name: "UMI Panel 变异"
+  short_description: "深入规划靶向 panel 与 UMI 感知的变异流程。"
+  default_prompt: "Plan a UMI-aware targeted DNA panel workflow, preserve barcode handling, check public tools, and prepare an auditable preflight-first plan."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "打包与公证"
+  short_description: "检查打包、签名与公证准备情况。"
+  default_prompt: "Use $packaging-notarization to inspect a macOS app archive or bundle, explain distribution readiness, and summarize the next validation or repair step."

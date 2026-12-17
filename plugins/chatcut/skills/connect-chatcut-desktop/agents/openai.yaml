@@ -1,0 +1,7 @@
+interface:
+  display_name: "连接 ChatCut 桌面端"
+  short_description: "下载、安装并连接 ChatCut 桌面端。"
+  default_prompt: "Create a new ChatCut project and start editing my video."
+policy:
+  products:
+    - CODEX

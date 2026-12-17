@@ -1,0 +1,4 @@
+interface:
+  display_name: "攻击路径分析"
+  short_description: "对安全发现执行攻击路径分析。"
+  default_prompt: "Use $attack-path-analysis to trace a given security finding from source to sink and calibrate severity accordingly."

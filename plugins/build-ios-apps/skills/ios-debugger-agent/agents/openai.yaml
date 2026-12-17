@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS 调试代理"
+  short_description: "在模拟器上调试 iOS 应用。"
+  default_prompt: "Use $ios-debugger-agent to build, launch, and inspect the current iOS app on the booted simulator."

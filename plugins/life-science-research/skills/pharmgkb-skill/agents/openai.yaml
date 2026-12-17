@@ -1,0 +1,3 @@
+interface:
+  display_name: "PharmGKB"
+  short_description: "获取 PharmGKB 药物基因组学摘要。"

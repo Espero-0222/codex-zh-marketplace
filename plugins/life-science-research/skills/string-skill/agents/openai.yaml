@@ -1,0 +1,3 @@
+interface:
+  display_name: "STRING"
+  short_description: "获取 STRING 网络摘要。"

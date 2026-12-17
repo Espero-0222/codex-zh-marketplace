@@ -1,0 +1,4 @@
+interface:
+  display_name: "表观基因组峰"
+  short_description: "规划 ATAC/ChIP/CUT&RUN/CUT&Tag 分析。"
+  default_prompt: "Classify my epigenomics assay, route ATAC-seq versus ChIP/CUT&RUN/CUT&Tag, check controls and replicates, and prepare a preflight-first peak plan."

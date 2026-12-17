@@ -1,0 +1,8 @@
+interface:
+  display_name: "旁白"
+  short_description: "创建一致且适配画面的旁白。"
+  default_prompt: Use $narrator to turn these lines into consistent narration takes.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

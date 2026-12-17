@@ -1,0 +1,3 @@
+interface:
+  display_name: "支付"
+  short_description: "Stripe 支付集成指南——Vercel Marketplace 配置、结账会话与 Webhook。"

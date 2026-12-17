@@ -1,0 +1,6 @@
+interface:
+  display_name: "数据分析导航"
+  short_description: "为宽泛的数据分析流程与配置请求选择入口。"
+  default_prompt: "Help me choose the right Data Analytics workflow for this analysis task."
+policy:
+  allow_implicit_invocation: true

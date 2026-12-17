@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Video SDK（macOS）"
+  short_description: "用于构建 macOS 原生桌面视频应用。"
+policy:
+  allow_implicit_invocation: false

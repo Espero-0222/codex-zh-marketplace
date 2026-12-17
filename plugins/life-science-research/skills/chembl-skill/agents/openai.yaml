@@ -1,0 +1,3 @@
+interface:
+  display_name: "ChEMBL"
+  short_description: "获取 ChEMBL 活性与靶点摘要。"

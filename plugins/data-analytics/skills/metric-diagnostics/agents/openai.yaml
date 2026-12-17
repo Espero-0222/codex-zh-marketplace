@@ -1,0 +1,6 @@
+interface:
+  display_name: "指标诊断"
+  short_description: "诊断指标变化、异常、缺口与数据偏差。"
+  default_prompt: "Diagnose why a metric changed by reproducing it, validating drivers, and summarizing the evidence."
+policy:
+  allow_implicit_invocation: true

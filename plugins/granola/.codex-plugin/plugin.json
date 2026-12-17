@@ -1,0 +1,32 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Granola",
+    "url": "https://www.granola.ai"
+  },
+  "description": "Granola MCP 将你的会议历史连接到助手，让它能在你工作时从过往对话中提取真实上下文。可用于撰写 PRD 或提案时拉取客户反馈、利益相关方意见和决策；制作演示或报告时融合多次会议洞察；编码时提供规划会议中的项目背景、需求和技术决策；战略分析时合并会议洞察与其他资料。助手可按主题、人物、公司或时间段搜索 Granola 会议，并在回答中引用具体对话。",
+  "homepage": "https://www.granola.ai",
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "composerIcon": "./assets/composer-icon.png",
+    "defaultPrompt": [
+      "Summarize what happened in the Hearthbase deal so far"
+    ],
+    "developerName": "Granola",
+    "displayName": "Granola",
+    "logo": "./assets/logo.png",
+    "longDescription": "Granola MCP 将你的会议历史连接到 Codex，让你的助手在工作时从过往对话中提取真实上下文。适用于撰写 PRD 或提案、制作演示或报告、带上下文编码、战略分析等场景。助手可按主题、人物、公司或时间段搜索 Granola 会议，并在回答中引用具体对话，无需再切换标签页查找客户原话或决策时间。不同于复制粘贴会议纪要，助手会自动从会议历史中提取所需内容，让你专注于工作本身。",
+    "privacyPolicyURL": "https://help.granola.ai/article/privacy-policy",
+    "screenshots": [],
+    "shortDescription": "补充你的会议上下文",
+    "supportURL": "https://help.granola.ai/",
+    "termsOfServiceURL": "https://help.granola.ai/article/platform-terms-of-service",
+    "websiteURL": "https://www.granola.ai"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "name": "granola",
+  "repository": "https://github.com/openai/plugins",
+  "version": "1.0.0"
+}

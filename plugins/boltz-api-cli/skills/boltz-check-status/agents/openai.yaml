@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boltz 状态查询"
+  short_description: "查看 Boltz 任务并恢复输出结果。"
+  default_prompt: "Use $boltz-check-status to find this Boltz job, inspect its state, and recover downloaded outputs."

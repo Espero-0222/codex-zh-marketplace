@@ -1,0 +1,6 @@
+interface:
+  display_name: "构建仪表盘"
+  short_description: "创建有数据来源的仪表盘，用于监控表现、探索驱动因素并采取行动。"
+  default_prompt: "Build a dashboard for a product or business metric with clear definitions, useful filters, validation, and handoff."
+policy:
+  allow_implicit_invocation: true

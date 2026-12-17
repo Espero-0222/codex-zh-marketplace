@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify Functions"
+  short_description: "构建 Shopify 后端自定义逻辑。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-functions to build or validate a Shopify Function."

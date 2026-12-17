@@ -1,0 +1,6 @@
+interface:
+  display_name: "产品设计"
+  short_description: "Product Design 的主入口，覆盖设计探索、研究、审计、评审、原型克隆、QA 与分享。"
+  default_prompt: "What can Product Design do?"
+policy:
+  allow_implicit_invocation: true

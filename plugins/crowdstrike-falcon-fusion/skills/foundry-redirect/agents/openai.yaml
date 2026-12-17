@@ -1,0 +1,3 @@
+interface:
+  display_name: "Foundry 应用引导"
+  short_description: "当用户需要构建 Foundry 应用时引导到对应插件。"

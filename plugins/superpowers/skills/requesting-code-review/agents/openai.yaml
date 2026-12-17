@@ -1,0 +1,3 @@
+interface:
+  display_name: "请求代码审查"
+  short_description: "在合并前请求聚焦的代码审查。"

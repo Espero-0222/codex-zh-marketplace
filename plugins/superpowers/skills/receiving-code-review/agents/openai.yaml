@@ -1,0 +1,3 @@
+interface:
+  display_name: "接收代码审查"
+  short_description: "在落实修改前评估审查反馈。"

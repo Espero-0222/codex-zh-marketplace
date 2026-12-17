@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Expo 运行操作"
+  short_description: "将 Expo 项目接入 Codex 应用的运行按钮与操作终端。"
+  default_prompt: "Use $codex-expo-run-actions to create an Expo project-local run script, wire .codex/environments/environment.toml, expose a Codex app Run action, and optionally add direct iOS, Android, web, dev-client, tunnel, or export buttons."

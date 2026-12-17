@@ -1,0 +1,3 @@
+interface:
+  display_name: "MGnify"
+  short_description: "获取 MGnify 微生物组摘要。"

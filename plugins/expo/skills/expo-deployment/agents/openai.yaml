@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo 部署"
+  short_description: "将 Expo 应用部署到 TestFlight、App Store、Play Store、EAS Hosting 与 API 路由。"
+  default_prompt: "Use $expo-deployment when preparing production EAS builds, store submissions, web deploys, TestFlight distribution, app-store metadata, version management, or deployment workflows for an Expo app."

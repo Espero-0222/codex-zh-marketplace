@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify 合作伙伴"
+  short_description: "使用 Shopify Partner API。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-partner to work with Partner Dashboard API data."

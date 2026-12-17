@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Cobrowse SDK"
+  short_description: "用于 Cobrowse 共同浏览。"
+policy:
+  allow_implicit_invocation: false

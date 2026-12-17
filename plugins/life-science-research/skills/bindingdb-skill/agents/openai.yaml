@@ -1,0 +1,3 @@
+interface:
+  display_name: "BindingDB"
+  short_description: "获取 BindingDB 配体-靶点摘要。"

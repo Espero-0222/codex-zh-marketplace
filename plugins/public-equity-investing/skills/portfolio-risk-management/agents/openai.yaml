@@ -1,0 +1,5 @@
+interface:
+  display_name: "组合风险管理"
+  short_description: "确定公开股票仓位规模并设计保论点对冲。"
+policy:
+  allow_implicit_invocation: false

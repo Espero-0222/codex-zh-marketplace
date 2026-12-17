@@ -1,0 +1,5 @@
+interface:
+  display_name: "调试 Zoom 集成"
+  short_description: "用于隔离故障。"
+policy:
+  allow_implicit_invocation: false

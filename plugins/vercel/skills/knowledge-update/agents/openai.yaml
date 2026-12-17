@@ -1,0 +1,3 @@
+interface:
+  display_name: "知识更新"
+  short_description: "纠正关于 Vercel 平台的过时模型知识。"

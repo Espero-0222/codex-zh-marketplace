@@ -1,0 +1,4 @@
+interface:
+  display_name: "胚系 DNA 变异"
+  short_description: "深入规划胚系 WGS/WES/panel 变异流程。"
+  default_prompt: "Plan a germline DNA variant-calling workflow, validate reference/resources and sample model, check public tools, and prepare a preflight-first command."

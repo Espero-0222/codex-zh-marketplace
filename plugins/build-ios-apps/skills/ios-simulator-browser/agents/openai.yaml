@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS 模拟器浏览器"
+  short_description: "镜像显示 iOS 模拟器。"
+  default_prompt: "Use $ios-simulator-browser to render a SwiftUI preview in the in-app browser."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "网站转 HyperFrames"
+  short_description: "抓取网站并据此创建 HyperFrames 视频。"

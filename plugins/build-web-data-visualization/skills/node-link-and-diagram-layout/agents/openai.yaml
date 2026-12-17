@@ -1,0 +1,5 @@
+interface:
+  display_name: "节点链接与图表布局"
+  short_description: "为节点链接图选择合适的布局策略。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "构建 Zoom 联络中心应用"
+  short_description: "用于联络中心。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: "测试分诊"
+  short_description: "运行并解释 macOS 测试失败，聚焦复现。"
+  default_prompt: "Use $test-triage to run the smallest meaningful macOS test scope first, classify failures correctly, and summarize the next best rerun or fix."

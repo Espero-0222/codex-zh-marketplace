@@ -1,0 +1,3 @@
+interface:
+  display_name: "路由中间件"
+  short_description: "Vercel Routing Middleware 指南——缓存前请求拦截、重写、重定向与个性化。"

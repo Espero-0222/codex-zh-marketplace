@@ -1,0 +1,3 @@
+interface:
+  display_name: "整理 Dropbox 文件夹"
+  short_description: "通过创建文件夹、复制或移动内容来整理 Dropbox。"

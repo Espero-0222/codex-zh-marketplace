@@ -1,0 +1,6 @@
+interface:
+  display_name: "Twilio 发送消息"
+  short_description: "twilio-send-message 的 Twilio 技能指导。"
+  icon_small: "../../assets/logo.svg"
+  icon_large: "../../assets/logo.svg"
+  brand_color: "#F22F46"

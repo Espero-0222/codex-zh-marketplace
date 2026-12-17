@@ -1,0 +1,3 @@
+interface:
+  display_name: "JSON 渲染"
+  short_description: "AI 聊天响应渲染指南——UIMessage 分段、工具调用展示、流式状态等。"

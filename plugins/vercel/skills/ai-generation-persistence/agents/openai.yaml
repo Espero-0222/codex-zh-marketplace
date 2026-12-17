@@ -1,0 +1,3 @@
+interface:
+  display_name: "AI 生成持久化"
+  short_description: "AI 生成持久化模式：唯一 ID、可访问 URL、数据库存储与成本追踪。"

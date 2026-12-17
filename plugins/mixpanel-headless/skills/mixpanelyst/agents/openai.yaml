@@ -1,0 +1,3 @@
+interface:
+  display_name: "Mixpanel 分析"
+  short_description: "使用 Python 查询、探索、可视化并分析 Mixpanel 产品分析数据。"

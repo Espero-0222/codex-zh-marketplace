@@ -1,0 +1,6 @@
+interface:
+  display_name: "录入创意制作"
+  short_description: "打开 Creative Production。"
+  default_prompt: "Use $intake to open Creative Production and guide me through a flow."
+policy:
+  allow_implicit_invocation: true

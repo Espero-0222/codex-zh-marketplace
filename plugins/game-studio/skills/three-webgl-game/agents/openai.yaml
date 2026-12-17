@@ -1,0 +1,4 @@
+interface:
+  display_name: "Three WebGL 游戏"
+  short_description: "使用 Three.js 构建浏览器游戏运行时。"
+  default_prompt: "Implement this browser-game runtime with plain Three.js and keep the scene architecture easy to debug."

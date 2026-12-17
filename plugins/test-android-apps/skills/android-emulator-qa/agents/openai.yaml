@@ -1,0 +1,14 @@
+interface:
+  display_name: "模拟器 QA"
+  short_description: "使用 adb 驱动 Android 模拟器 QA。"
+dependencies:
+  tools:
+    - type: "cli"
+      value: "adb"
+      description: "Android Debug Bridge for emulator/app control"
+    - type: "cli"
+      value: "python3"
+      description: "Run UI tree helper scripts"
+    - type: "cli"
+      value: "gradle"
+      description: "Build and install app variants"

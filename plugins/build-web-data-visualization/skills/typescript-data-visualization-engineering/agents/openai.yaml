@@ -1,0 +1,5 @@
+interface:
+  display_name: "TypeScript 数据可视化工程"
+  short_description: "用 TypeScript 构建强类型数据可视化。"
+policy:
+  allow_implicit_invocation: false

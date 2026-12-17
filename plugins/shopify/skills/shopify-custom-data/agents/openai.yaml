@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify 自定义数据"
+  short_description: "建模 metafields 与 metaobjects。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-custom-data to design Shopify metafields or metaobjects."

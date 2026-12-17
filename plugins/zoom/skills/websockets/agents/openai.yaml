@@ -1,0 +1,5 @@
+interface:
+  display_name: "配置 Zoom WebSocket"
+  short_description: "用于构建 Zoom WebSocket。"
+policy:
+  allow_implicit_invocation: false

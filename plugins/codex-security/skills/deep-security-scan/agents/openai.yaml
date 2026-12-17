@@ -1,0 +1,4 @@
+interface:
+  display_name: "深度安全扫描"
+  short_description: "运行更深入的安全扫描。"
+  default_prompt: "Use $codex-security:deep-security-scan to run a deep Codex Security scan."

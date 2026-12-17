@@ -1,0 +1,46 @@
+{
+  "name": "game-studio",
+  "version": "0.1.2",
+  "description": "通过引导式 2D 与 3D 工作流、资产管线和试玩测试支持，设计、制作原型并发布浏览器游戏。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://openai.com/",
+  "repository": "https://github.com/openai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "games",
+    "phaser",
+    "threejs",
+    "react-three-fiber",
+    "gltf",
+    "rapier",
+    "webgl",
+    "sprites",
+    "playtest"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "游戏工作室",
+    "shortDescription": "设计、制作原型并发布浏览器游戏",
+    "longDescription": "通过覆盖玩法系统、界面、资产管线和试玩测试的引导式工作流，在 2D 和 3D 项目中规划、制作原型并构建浏览器游戏。",
+    "developerName": "OpenAI",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/terms-of-use/",
+    "defaultPrompt": [
+      "Design a browser game and plan the core loop"
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/game-studio.svg",
+    "logo": "./assets/app-icon.png",
+    "screenshots": []
+  }
+}

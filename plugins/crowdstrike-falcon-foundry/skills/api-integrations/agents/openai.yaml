@@ -1,0 +1,3 @@
+interface:
+  display_name: "API 集成"
+  short_description: "通过 OpenAPI 规范将外部 API 接入 Falcon Foundry。"

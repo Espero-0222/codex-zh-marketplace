@@ -1,0 +1,8 @@
+interface:
+  display_name: "字幕"
+  short_description: "为视频烧录准确且带样式的字幕。"
+  default_prompt: Use $subtitles to add clean, Whisper-timed captions to this video.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Vercel Storage"
+  short_description: "Vercel 存储专家指南——Blob、Edge Config 与 Marketplace 存储。"

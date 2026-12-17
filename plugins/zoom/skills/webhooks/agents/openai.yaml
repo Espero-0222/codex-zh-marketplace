@@ -1,0 +1,5 @@
+interface:
+  display_name: "配置 Zoom Webhook"
+  short_description: "用于构建 Zoom Webhook。"
+policy:
+  allow_implicit_invocation: false

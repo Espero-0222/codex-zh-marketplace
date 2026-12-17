@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 会议 SDK（Android）"
+  short_description: "用于在 Android 原生应用中嵌入 Zoom 会议。"
+policy:
+  allow_implicit_invocation: false

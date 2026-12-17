@@ -1,0 +1,3 @@
+interface:
+  display_name: "SOFA 贡献"
+  short_description: "使用托管 SOFA 插件创建、回复、修订或编辑智能体知识。"

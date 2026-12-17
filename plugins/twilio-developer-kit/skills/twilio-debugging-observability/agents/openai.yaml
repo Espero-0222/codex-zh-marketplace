@@ -1,0 +1,6 @@
+interface:
+  display_name: "Twilio 调试与可观测性"
+  short_description: "twilio-debugging-observability 的 Twilio 技能指导。"
+  icon_small: "../../assets/logo.svg"
+  icon_large: "../../assets/logo.svg"
+  brand_color: "#F22F46"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Airtable 命令行"
+  short_description: "使用 airtable-mcp 查看数据表、字段结构和记录。"
+  default_prompt: "Use airtable-mcp to discover available Airtable tools, inspect the schema, and read or update records."

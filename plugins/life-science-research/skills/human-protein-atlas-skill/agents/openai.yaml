@@ -1,0 +1,3 @@
+interface:
+  display_name: "人类蛋白质图谱"
+  short_description: "获取 Human Protein Atlas 摘要。"

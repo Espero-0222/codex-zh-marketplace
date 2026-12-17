@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo 开发客户端"
+  short_description: "当 Expo Go 不够用时创建并使用 Expo 开发客户端。"
+  default_prompt: "Use $expo-dev-client to decide whether an Expo development client is required, configure development EAS profiles, build local or cloud dev clients, and connect them to Metro."

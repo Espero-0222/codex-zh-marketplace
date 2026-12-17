@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 会议 SDK（React Native）"
+  short_description: "用于在 React Native 中嵌入 Zoom 会议。"
+policy:
+  allow_implicit_invocation: false

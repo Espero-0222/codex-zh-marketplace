@@ -1,0 +1,3 @@
+interface:
+  display_name: "Figma 实现动效"
+  short_description: "将 Figma 动效与动画转换为生产级应用代码。"

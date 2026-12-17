@@ -1,0 +1,46 @@
+{
+  "name": "outlook-email",
+  "version": "0.1.7",
+  "description": "通过已配置的 Microsoft Outlook 应用连接器处理邮件。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook",
+  "repository": "https://github.com/openai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "outlook-email",
+    "outlook",
+    "email",
+    "microsoft",
+    "microsoft 365",
+    "office 365",
+    "exchange",
+    "mail",
+    "inbox"
+  ],
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "Outlook 邮件",
+    "shortDescription": "分诊 Outlook 收件箱",
+    "longDescription": "使用 Outlook 邮件分诊收件箱、总结邮件线程、提取待办事项，并起草回复或转发内容。",
+    "developerName": "OpenAI",
+    "category": "Communication",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook",
+    "privacyPolicyURL": "https://www.microsoft.com/en-us/privacy/privacystatement",
+    "termsOfServiceURL": "https://www.microsoft.com/en-us/servicesagreement/",
+    "defaultPrompt": [
+      "Triage inbox, summarize thread, or draft reply or forward"
+    ],
+    "brandColor": "#0078D4",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}

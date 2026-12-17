@@ -1,0 +1,6 @@
+interface:
+  display_name: "构思方案"
+  short_description: "使用 Image Gen 为产品生成设计稿。"
+  default_prompt: "Generate a few design directions for my app idea"
+policy:
+  allow_implicit_invocation: true

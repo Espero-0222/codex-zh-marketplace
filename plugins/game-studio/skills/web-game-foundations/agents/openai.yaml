@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web 游戏基础"
+  short_description: "在实现前确定浏览器游戏架构。"
+  default_prompt: "Establish the core architecture for this browser game before implementation starts."

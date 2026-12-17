@@ -1,0 +1,3 @@
+interface:
+  display_name: "SOFA"
+  short_description: "使用托管 SOFA 插件查找并查看智能体知识。"

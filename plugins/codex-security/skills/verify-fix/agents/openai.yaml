@@ -1,0 +1,4 @@
+interface:
+  display_name: "验证修复"
+  short_description: "在不修改代码的前提下验证安全修复。"
+  default_prompt: "Use $verify-fix to verify that a reported security vulnerability is fixed without modifying the repository."

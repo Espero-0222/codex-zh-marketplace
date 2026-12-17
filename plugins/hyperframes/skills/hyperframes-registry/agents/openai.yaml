@@ -1,0 +1,3 @@
+interface:
+  display_name: "HyperFrames 注册表"
+  short_description: "将注册表区块与组件安装并接入 HyperFrames 合成。"

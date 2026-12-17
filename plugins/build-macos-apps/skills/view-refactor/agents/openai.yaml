@@ -1,0 +1,4 @@
+interface:
+  display_name: "视图重构"
+  short_description: "重构 macOS SwiftUI 视图与场景，形成稳定的桌面结构。"
+  default_prompt: "Use $view-refactor to split oversized macOS scenes, stabilize sidebar and selection structure, extract commands and toolbar logic, and keep AppKit escape hatches narrow."

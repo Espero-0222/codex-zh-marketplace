@@ -1,0 +1,4 @@
+interface:
+  display_name: "升级 Expo"
+  short_description: "升级 Expo SDK、修复依赖、迁移到 React 19 / React Compiler 并替换弃用包。"
+  default_prompt: "Use $upgrading-expo to upgrade an Expo SDK, run diagnostics, fix dependency conflicts, decide whether prebuild/cache clearing applies, and migrate away from deprecated Expo packages."

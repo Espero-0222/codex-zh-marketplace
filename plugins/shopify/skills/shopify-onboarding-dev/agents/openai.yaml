@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify 开发者入门"
+  short_description: "开始在 Shopify 上开发。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-onboarding-dev to start a Shopify app, theme, or developer workflow."

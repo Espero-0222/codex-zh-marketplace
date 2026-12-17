@@ -1,0 +1,5 @@
+interface:
+  display_name: "报告、PDF 与幻灯片自动化"
+  short_description: "排版并导出数据丰富的报告与文档。"
+policy:
+  allow_implicit_invocation: false

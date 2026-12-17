@@ -1,0 +1,3 @@
+interface:
+  display_name: "Supabase Postgres 最佳实践"
+  short_description: "使用 Supabase 的 Postgres 性能优化与最佳实践。"

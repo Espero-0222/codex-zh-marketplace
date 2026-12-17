@@ -1,0 +1,3 @@
+interface:
+  display_name: "NCBI Clinical Tables"
+  short_description: "获取 Clinical Tables 基因查询摘要。"

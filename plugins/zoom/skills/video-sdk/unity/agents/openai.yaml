@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Video SDK（Unity）"
+  short_description: "用于 Unity 包装集成。"
+policy:
+  allow_implicit_invocation: false

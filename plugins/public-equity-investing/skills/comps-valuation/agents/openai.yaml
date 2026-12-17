@@ -1,0 +1,7 @@
+interface:
+  display_name: "可比公司估值"
+  short_description: "公开股票可比公司报告与工作簿模型。"
+  brand_color: "#1F6FEB"
+  default_prompt: "Use $comps-valuation to analyze a public-equity peer set or build a comps valuation workbook."
+policy:
+  allow_implicit_invocation: false

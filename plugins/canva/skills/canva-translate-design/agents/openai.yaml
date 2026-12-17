@@ -1,0 +1,3 @@
+interface:
+  display_name: "Canva 翻译设计"
+  short_description: "将 Canva 设计中的所有文本翻译为其他语言并生成副本。"

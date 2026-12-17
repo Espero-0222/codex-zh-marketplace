@@ -1,0 +1,3 @@
+interface:
+  display_name: "函数调用 Falcon API"
+  short_description: "在 Foundry 函数处理程序中调用 CrowdStrike Falcon 平台 API。"

@@ -1,0 +1,27 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Adobe Inc"
+  },
+  "description": "使用 Adobe 创意工具设计、合成和编辑图片、视频与营销素材，包括批量修图、创建产品样机、适配社交尺寸、模板设计、快速剪辑和人像精修。",
+  "interface": {
+    "capabilities": [],
+    "category": "Creativity",
+    "defaultPrompt": [
+      "turn my video into a short highlight reel",
+      "resize these photos for my social media platforms",
+      "find a template for a promotional flyer"
+    ],
+    "developerName": "Adobe Inc",
+    "displayName": "Adobe",
+    "longDescription": "将 Adobe Creative Cloud 的创意能力引入 Codex：批量调整照片风格、从标志或设计素材生成产品样机、将图片导出为多平台社交尺寸、使用 Adobe Express 模板创建设计，以及将视频剪辑为精彩集锦或批量精修人像。",
+    "privacyPolicyURL": "https://www.adobe.com/privacy/policy.html",
+    "shortDescription": "设计、合成与编辑",
+    "supportURL": "https://discord.gg/tppGPapr2e",
+    "termsOfServiceURL": "https://www.adobe.com/legal/terms.html",
+    "websiteURL": "https://www.adobe.com"
+  },
+  "name": "adobe",
+  "skills": "./skills",
+  "version": "8.0.0"
+}

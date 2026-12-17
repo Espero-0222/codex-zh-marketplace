@@ -1,0 +1,4 @@
+interface:
+  display_name: "原生数据获取"
+  short_description: "实现并调试 Expo 网络请求、缓存、认证、离线支持与路由数据加载器。"
+  default_prompt: "Use $native-data-fetching for Expo data fetching work: fetch wrappers, React Query or SWR setup, error handling, retry/cancellation, authenticated requests, environment-based API URLs, offline behavior, and Expo Router loaders."

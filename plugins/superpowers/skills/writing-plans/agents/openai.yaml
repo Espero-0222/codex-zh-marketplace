@@ -1,0 +1,3 @@
+interface:
+  display_name: "编写计划"
+  short_description: "将规格转化为详细的多步骤实现计划。"

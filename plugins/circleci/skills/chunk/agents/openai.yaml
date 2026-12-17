@@ -1,0 +1,3 @@
+interface:
+  display_name: "Chunk"
+  short_description: "在界面或命令行中使用 CircleCI Chunk。"

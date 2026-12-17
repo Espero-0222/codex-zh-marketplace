@@ -1,0 +1,5 @@
+interface:
+  display_name: "选择 Zoom 方案"
+  short_description: "用于选择架构方案。"
+policy:
+  allow_implicit_invocation: false

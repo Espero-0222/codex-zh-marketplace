@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify Polaris 客户账户扩展"
+  short_description: "构建客户账户扩展。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-polaris-customer-account-extensions to build customer account UI extensions."

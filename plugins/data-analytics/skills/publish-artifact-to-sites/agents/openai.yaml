@@ -1,0 +1,3 @@
+interface:
+  display_name: "发布分析产物至 Sites"
+  short_description: "通过 Sites 发布已验证的分析报告或仪表盘产物。"

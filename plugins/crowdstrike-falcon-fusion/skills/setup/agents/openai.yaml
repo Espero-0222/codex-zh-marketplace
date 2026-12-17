@@ -1,0 +1,3 @@
+interface:
+  display_name: "凭据配置"
+  short_description: "配置 CrowdStrike Falcon API 凭据。"

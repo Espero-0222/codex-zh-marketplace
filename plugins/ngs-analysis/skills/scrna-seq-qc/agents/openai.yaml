@@ -1,0 +1,4 @@
+interface:
+  display_name: "scRNA-seq 质控"
+  short_description: "辅助 scRNA-seq 质控工作流。"
+  default_prompt: "Build or review a general single-cell RNA-seq QC pipeline and choose dataset-appropriate thresholds, annotation strategy, and visualization outputs."

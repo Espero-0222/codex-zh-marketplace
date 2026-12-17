@@ -1,0 +1,4 @@
+interface:
+  display_name: "USD 性能调优"
+  short_description: "诊断并优化 OpenUSD 场景性能。"
+  default_prompt: "Use $omniverse-usd-performance-tuning to diagnose and optimize a USD stage: confirm runtime context, capture baseline evidence, assess structure, route validation, run approved Scene Optimizer work, compare results, and produce the final optimization report."

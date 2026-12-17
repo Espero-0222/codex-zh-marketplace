@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo 模块"
+  short_description: "使用 Swift、Kotlin、TypeScript、自动链接和配置插件构建 Expo 原生模块与视图。"
+  default_prompt: "Use $expo-module to scaffold, implement, clean up, or review Expo native modules, native views, shared objects, lifecycle hooks, autolinking configuration, and config plugins."

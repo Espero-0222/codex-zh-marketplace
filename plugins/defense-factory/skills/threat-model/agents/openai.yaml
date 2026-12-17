@@ -1,0 +1,4 @@
+interface:
+  display_name: "威胁建模"
+  short_description: "构建仓库威胁模型。"
+  default_prompt: "Use $threat-model to build a repository threat model."

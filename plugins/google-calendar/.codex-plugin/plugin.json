@@ -1,0 +1,48 @@
+{
+  "name": "google-calendar",
+  "version": "1.2.6",
+  "description": "连接 Google 日历，用于日程安排、空闲查询、每日简报和日程管理。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://workspace.google.com/products/calendar/",
+  "repository": "https://github.com/openai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "google-calendar",
+    "google",
+    "google workspace",
+    "calendar",
+    "events",
+    "meetings",
+    "availability",
+    "agenda",
+    "daily-brief",
+    "scheduling",
+    "productivity"
+  ],
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "Google 日历",
+    "shortDescription": "管理 Google 日历日程",
+    "longDescription": "使用 Google 日历总结一天安排、查询空闲、列出日历，并直接在任务提示中创建、更新或删除日程。",
+    "developerName": "OpenAI",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://workspace.google.com/products/calendar/",
+    "privacyPolicyURL": "https://policies.google.com/privacy",
+    "termsOfServiceURL": "https://policies.google.com/terms",
+    "defaultPrompt": [
+      "Summarize my calendar, compare availability, prep meetings, or draft event details"
+    ],
+    "brandColor": "#4285F4",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}

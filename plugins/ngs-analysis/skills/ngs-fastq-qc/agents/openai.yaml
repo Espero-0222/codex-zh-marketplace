@@ -1,0 +1,4 @@
+interface:
+  display_name: "FASTQ 质控"
+  short_description: "运行公共 FASTQ 质控与修剪流程。"
+  default_prompt: "Inspect my FASTQs, infer pairings, check QC tools, interpret FastQC/MultiQC signals, and recommend trimming only when warranted."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 会议 SDK Web - 组件视图"
+  short_description: "可嵌入的 Zoom 会议组件。"
+policy:
+  allow_implicit_invocation: false

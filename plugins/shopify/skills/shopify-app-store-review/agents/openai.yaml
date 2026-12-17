@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify 应用商店审核"
+  short_description: "预检应用提交要求。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-app-store-review to check my Shopify app before submission."

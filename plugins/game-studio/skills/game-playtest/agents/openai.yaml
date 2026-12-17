@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏试玩测试"
+  short_description: "运行浏览器游戏试玩与 QA。"
+  default_prompt: "Playtest the browser game, check core interactions and visual state changes, and report concrete issues."

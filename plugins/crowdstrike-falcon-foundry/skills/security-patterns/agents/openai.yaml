@@ -1,0 +1,3 @@
+interface:
+  display_name: "安全模式"
+  short_description: "Falcon Foundry 应用的安全模式，涵盖 OAuth 权限、RBAC、输入校验和凭据管理。"

@@ -1,0 +1,56 @@
+{
+  "name": "creative-production",
+  "version": "0.1.25",
+  "description": "探索营销活动创意、概念图、情绪板、产品植入、广告方向、商品详情图、社交媒体帖子和发布素材。",
+  "author": {
+    "name": "Creative Production",
+    "email": "adrianmasson@openai.com, storus@openai.com"
+  },
+  "homepage": "https://github.com/openai/oai-maintained-plugins/tree/main/plugins/creative-production",
+  "repository": "https://github.com/openai/oai-maintained-plugins/tree/main/plugins/creative-production",
+  "license": "Proprietary",
+  "keywords": [
+    "creative-production",
+    "marketing",
+    "creative",
+    "visuals",
+    "images",
+    "image-generation",
+    "mood-board",
+    "campaigns",
+    "ads",
+    "social-posts",
+    "product-photos",
+    "brand",
+    "design",
+    "marketing-assets",
+    "visual-exploration",
+    "asset-production"
+  ],
+  "skills": "./skills/",
+  "apps": "./.app.json",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "创意制作",
+    "shortDescription": "根据简报或产品图片创建营销视觉素材",
+    "longDescription": "探索营销活动创意、概念图、情绪板、产品植入、广告方向、商品详情图、社交媒体帖子和发布素材。",
+    "developerName": "OpenAI",
+    "category": "Creativity",
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/terms-of-use/",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Start me on a creative production workflow",
+      "Generate concept images for this visual brief",
+      "Create product placements from this image"
+    ],
+    "brandColor": "#924FF7",
+    "composerIcon": "./assets/composerIcon.svg",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}

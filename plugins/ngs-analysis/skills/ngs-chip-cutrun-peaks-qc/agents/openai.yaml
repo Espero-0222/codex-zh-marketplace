@@ -1,0 +1,4 @@
+interface:
+  display_name: "ChIP/CUT&RUN 峰 QC"
+  short_description: "深入规划 ChIP-seq、CUT&RUN 与 CUT&Tag 峰值流程。"
+  default_prompt: "Plan a ChIP-seq or CUT&RUN/CUT&Tag workflow, validate controls and target type, check public tools, and prepare a preflight-first command."

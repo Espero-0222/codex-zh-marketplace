@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bulk RNA-seq 差异表达"
+  short_description: "深入设计差异表达分析与结果规划。"
+  default_prompt: "Plan bulk RNA-seq differential expression from counts, verify design and contrasts, and produce an auditable analysis plan."

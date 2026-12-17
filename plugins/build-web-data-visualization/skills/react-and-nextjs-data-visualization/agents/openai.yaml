@@ -1,0 +1,5 @@
+interface:
+  display_name: "React 与 Next.js 数据可视化"
+  short_description: "将数据可视化集成到 React 与 Next.js 应用。"
+policy:
+  allow_implicit_invocation: false

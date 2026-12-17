@@ -1,0 +1,53 @@
+{
+  "name": "codex-security",
+  "version": "0.1.33",
+  "description": "用于安全扫描、分析和调查的 Codex 安全工作流。",
+  "author": {
+    "name": "OpenAI"
+  },
+  "homepage": "https://developers.openai.com/codex/security",
+  "repository": "https://github.com/openai/codex-security",
+  "license": "Proprietary",
+  "keywords": [
+    "security",
+    "code-review",
+    "diff-review",
+    "appsec",
+    "threat-modeling"
+  ],
+  "skills": "./skills/",
+  "apps": "./.app.json",
+  "mcpServers": "./.mcp.json",
+  "codexSecurity": {
+    "directDeepScanEngine": 1,
+    "hostedScopeInventory": 1,
+    "scopedInventoryReceipt": 1,
+    "standardScanHandoff": 1,
+    "workerProviderSnapshot": 4
+  },
+  "interface": {
+    "displayName": "Codex 安全",
+    "shortDescription": "针对代码库的安全扫描",
+    "longDescription": "Codex 安全打包了可复用的安全扫描、分析、验证与调查工作流，覆盖代码、差异及相关产物。",
+    "developerName": "OpenAI",
+    "category": "Security",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/row-privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/row-terms-of-use/",
+    "defaultPrompt": [
+      "Run a Codex Security scan on this repository.",
+      "Run a Codex Security diff scan on this PR, commit, branch diff, or working-tree patch.",
+      "Triage existing security findings against this repository."
+    ],
+    "brandColor": "#111111",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "screenshots": [],
+    "supportURL": "https://help.openai.com/en/articles/20001107-codex-security"
+  }
+}

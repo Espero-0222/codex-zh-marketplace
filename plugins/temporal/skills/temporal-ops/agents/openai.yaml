@@ -1,0 +1,5 @@
+interface:
+  display_name: "Temporal 运维"
+  short_description: "管理和诊断 Temporal Cloud 与自托管环境。"
+policy:
+  allow_implicit_invocation: false

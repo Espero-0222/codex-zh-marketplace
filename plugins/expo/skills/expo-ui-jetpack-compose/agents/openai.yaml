@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo UI Jetpack Compose"
+  short_description: "在 Expo React Native 应用中使用 @expo/ui/jetpack-compose 视图与修饰符。"
+  default_prompt: "Use $expo-ui-jetpack-compose when adding or reviewing @expo/ui/jetpack-compose Host trees, Compose-like components, modifiers, Material-style UI, and Android vector icon assets."

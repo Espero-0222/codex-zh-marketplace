@@ -1,0 +1,3 @@
+interface:
+  display_name: "CELLxGENE"
+  short_description: "获取 CELLxGENE 集合摘要。"

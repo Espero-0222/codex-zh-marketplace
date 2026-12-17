@@ -1,0 +1,5 @@
+interface:
+  display_name: "构建 Zoom 虚拟助手"
+  short_description: "用于 Virtual Agent。"
+policy:
+  allow_implicit_invocation: false

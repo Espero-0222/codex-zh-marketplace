@@ -1,0 +1,50 @@
+{
+  "name": "build-ios-apps",
+  "version": "0.1.2",
+  "description": "使用 App Intents、SwiftUI 界面开发、Codex 内置浏览器中的模拟器镜像、性能分析、泄漏调查和模拟器调试等工作流构建 iOS 应用。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://openai.com/",
+  "repository": "https://github.com/openai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "ios",
+    "swift",
+    "swiftui",
+    "app-intents",
+    "shortcuts",
+    "siri",
+    "spotlight",
+    "xcode",
+    "performance",
+    "debugging",
+    "previews"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "构建 iOS 应用",
+    "shortDescription": "使用 App Intents、SwiftUI 与 Xcode 工作流构建、优化和调试 iOS 应用",
+    "longDescription": "使用“构建 iOS 应用”设计 App Intents 与 App Shortcuts，构建或重构 SwiftUI 界面，在 Codex 内置浏览器中渲染 SwiftUI 预览，采用 Liquid Glass 等现代 iOS 模式，审计运行时性能，采集 ETTrace 性能剖析，调查内存泄漏，并借助 XcodeBuildMCP 在模拟器上调试应用。",
+    "developerName": "OpenAI",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/terms-of-use/",
+    "defaultPrompt": [
+      "Build or debug an iOS app with SwiftUI, App Intents, and Simulator."
+    ],
+    "brandColor": "#0A84FF",
+    "composerIcon": "./assets/build-ios-apps-small.svg",
+    "logo": "./assets/app-icon.png",
+    "screenshots": []
+  }
+}

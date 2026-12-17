@@ -1,0 +1,5 @@
+interface:
+  display_name: "股票模型更新"
+  short_description: "安全更新复制来的上市公司 Excel 模型，附来源映射、变更日志与评审包。"
+policy:
+  allow_implicit_invocation: false

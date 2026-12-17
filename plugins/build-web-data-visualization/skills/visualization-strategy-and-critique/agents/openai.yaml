@@ -1,0 +1,5 @@
+interface:
+  display_name: "可视化策略与评审"
+  short_description: "选择、排版、评审并解释数据可视化。"
+policy:
+  allow_implicit_invocation: false

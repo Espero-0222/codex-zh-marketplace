@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify 客户"
+  short_description: "使用 Customer Account API。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-customer to build Customer Account API queries or mutations."

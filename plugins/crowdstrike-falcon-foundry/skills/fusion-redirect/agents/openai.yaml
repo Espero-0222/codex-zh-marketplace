@@ -1,0 +1,3 @@
+interface:
+  display_name: "Fusion 工作流引导"
+  short_description: "当用户需要独立的 Falcon Fusion 工作流时引导到对应插件。"

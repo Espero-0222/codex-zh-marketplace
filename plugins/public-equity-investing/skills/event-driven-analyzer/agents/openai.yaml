@@ -1,0 +1,5 @@
+interface:
+  display_name: "事件驱动分析器"
+  short_description: "面向公开股票特殊情境的专业事件路径、概率、收益与预期回报分析。"
+policy:
+  allow_implicit_invocation: false

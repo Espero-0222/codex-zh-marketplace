@@ -1,0 +1,3 @@
+interface:
+  display_name: "可观测性"
+  short_description: "Vercel Observability 专家指南——日志、追踪、速度洞察与 Web 分析。"

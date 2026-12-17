@@ -1,0 +1,53 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "email": "support@openai.com",
+    "name": "Notion",
+    "url": "https://openai.com/"
+  },
+  "description": "用于实现规划、研究综合、会议准备和知识捕获的 Notion 工作流。",
+  "homepage": "https://www.notion.so/",
+  "interface": {
+    "brandColor": "#111111",
+    "brandColorDark": "#EEEEEE",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/notion-small.svg",
+    "defaultPrompt": [
+      "Search Notion workspace content, update pages, or turn specs, notes, and meeting context into structured outputs"
+    ],
+    "developerName": "Notion",
+    "displayName": "Notion",
+    "logo": "./assets/notion.png",
+    "logoDark": "./assets/notion-dark.png",
+    "longDescription": "Notion 工作流：将规格转化为实现计划、将研究综合为结构化文档、结合工作区上下文准备会议材料，并将决策或对话沉淀为持久的知识页面。",
+    "privacyPolicyURL": "https://www.notion.com/help/privacy",
+    "screenshots": [],
+    "shortDescription": "用于规格、研究、会议与知识捕获的 Notion 工作流",
+    "termsOfServiceURL": "https://www.notion.so/legal/terms-of-use",
+    "websiteURL": "https://www.notion.so/"
+  },
+  "keywords": [
+    "notion",
+    "wiki",
+    "notes",
+    "docs",
+    "projects",
+    "databases",
+    "documentation",
+    "research",
+    "meeting-prep",
+    "knowledge-management",
+    "planning"
+  ],
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "name": "notion",
+  "repository": "https://github.com/openai/plugins",
+  "skills": "./skills/",
+  "version": "0.1.7"
+}

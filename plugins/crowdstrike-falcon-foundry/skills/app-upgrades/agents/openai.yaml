@@ -1,0 +1,3 @@
+interface:
+  display_name: "应用升级"
+  short_description: "将基于模板安装的 Falcon Foundry 应用原地升级到新版模板。"

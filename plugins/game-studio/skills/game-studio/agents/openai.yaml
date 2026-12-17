@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏工作室"
+  short_description: "将浏览器游戏开发任务路由到正确路径。"
+  default_prompt: "Help me choose the right browser-game stack and workflow before implementation starts."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "物理 AI 基础设施配置与弹性扩缩容"
+  short_description: "配置物理 AI 基础设施并实现弹性扩缩容。"

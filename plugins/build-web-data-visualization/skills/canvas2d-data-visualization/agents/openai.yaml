@@ -1,0 +1,5 @@
+interface:
+  display_name: "Canvas2D 数据可视化"
+  short_description: "使用 Canvas2D 渲染数据可视化。"
+policy:
+  allow_implicit_invocation: false

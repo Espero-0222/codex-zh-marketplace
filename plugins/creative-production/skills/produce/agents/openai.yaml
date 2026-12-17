@@ -1,0 +1,6 @@
+interface:
+  display_name: "制作创意素材"
+  short_description: "创建并优化视觉创意。"
+  default_prompt: "Use $produce to create visual directions for this brief and show them in Creative Production."
+policy:
+  allow_implicit_invocation: true

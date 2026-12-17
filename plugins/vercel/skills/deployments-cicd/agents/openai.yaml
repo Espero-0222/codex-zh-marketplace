@@ -1,0 +1,3 @@
+interface:
+  display_name: "部署与 CI/CD"
+  short_description: "Vercel 部署与 CI/CD 专家指南。"

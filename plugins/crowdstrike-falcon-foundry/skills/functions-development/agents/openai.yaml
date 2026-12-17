@@ -1,0 +1,3 @@
+interface:
+  display_name: "函数开发"
+  short_description: "为 Falcon Foundry 应用构建无服务器 Go 或 Python 函数。"

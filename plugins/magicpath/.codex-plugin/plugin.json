@@ -1,0 +1,45 @@
+{
+  "name": "magicpath",
+  "version": "0.1.2",
+  "description": "使用 MagicPath 在 Codex 中查找、查看、安装、创建和编辑 UI 组件。",
+  "author": {
+    "name": "MagicPathAI",
+    "url": "https://github.com/MagicPathAI"
+  },
+  "homepage": "https://github.com/MagicPathAI/agent-skills",
+  "repository": "https://github.com/MagicPathAI/agent-skills",
+  "license": "UNLICENSED",
+  "keywords": [
+    "magicpath",
+    "codex",
+    "ui-components",
+    "design",
+    "react",
+    "tailwind"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MagicPath",
+    "shortDescription": "在 Codex 中查找、安装和编写 MagicPath UI 组件",
+    "longDescription": "通过 magicpath-ai CLI 使用 MagicPath：搜索 UI 组件、查看源码、将 React 和 TypeScript 组件安装到应用中、处理团队项目与主题，以及从本地代码创建或编辑画布组件。",
+    "developerName": "MagicPathAI",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.magicpath.ai/",
+    "privacyPolicyURL": "https://www.magicpath.ai/privacy",
+    "termsOfServiceURL": "https://www.magicpath.ai/terms",
+    "defaultPrompt": [
+      "Find a MagicPath button component and help me add it to this app.",
+      "Create a new MagicPath canvas component from this repository UI.",
+      "Use my MagicPath theme to adapt this component."
+    ],
+    "brandColor": "#111827",
+    "composerIcon": "./assets/magicpath.png",
+    "logo": "./assets/magicpath.png",
+    "screenshots": []
+  }
+}

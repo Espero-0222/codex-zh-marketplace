@@ -1,0 +1,7 @@
+interface:
+  display_name: "Remotion 字幕"
+  short_description: "转录、显示并制作字幕动画。"
+  icon_small: './assets/remotion-icon.png'
+  icon_large: './assets/remotion-icon.png'
+  brand_color: '#0B84F3'
+  default_prompt: '$remotion-captions: Transcribe my video and display captions'

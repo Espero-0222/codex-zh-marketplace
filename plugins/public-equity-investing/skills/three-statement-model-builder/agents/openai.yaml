@@ -1,0 +1,5 @@
+interface:
+  display_name: "三表模型构建器"
+  short_description: "构建公式优先的三表经营模型工作簿，含利润表/资产负债表/现金流等。"
+policy:
+  allow_implicit_invocation: false

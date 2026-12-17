@@ -1,0 +1,5 @@
+interface:
+  display_name: "无障碍与包容性可视化"
+  short_description: "让数据可视化更易访问、更具包容性。"
+policy:
+  allow_implicit_invocation: false

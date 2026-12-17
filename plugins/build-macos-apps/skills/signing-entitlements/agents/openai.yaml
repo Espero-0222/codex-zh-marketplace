@@ -1,0 +1,4 @@
+interface:
+  display_name: "签名与权限"
+  short_description: "检查 codesign、entitlements 与 Gatekeeper 失败原因。"
+  default_prompt: "Use $signing-entitlements to inspect a macOS app or binary, classify the signing or entitlement problem, and explain the minimum fix path."

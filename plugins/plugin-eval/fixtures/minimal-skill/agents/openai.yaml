@@ -1,0 +1,3 @@
+interface:
+  display_name: "最小技能"
+  short_description: "plugin-eval 测试用最小示例技能。"

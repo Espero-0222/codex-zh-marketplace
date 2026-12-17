@@ -1,0 +1,6 @@
+interface:
+  display_name: "Twilio 语音 ConversationRelay"
+  short_description: "twilio-voice-conversation-relay 的 Twilio 技能指导。"
+  icon_small: "../../assets/logo.svg"
+  icon_large: "../../assets/logo.svg"
+  brand_color: "#F22F46"

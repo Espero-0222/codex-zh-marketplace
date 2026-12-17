@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Rivet SDK"
+  short_description: "用于 Rivet SDK。"
+policy:
+  allow_implicit_invocation: false

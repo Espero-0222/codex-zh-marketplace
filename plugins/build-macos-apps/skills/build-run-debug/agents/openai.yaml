@@ -1,0 +1,4 @@
+interface:
+  display_name: "构建 / 运行 / 调试"
+  short_description: "以命令行优先流程构建和调试 macOS 应用。"
+  default_prompt: "Use $build-run-debug to discover the local project, build it for macOS, launch the app or executable, and summarize the real blocker when something fails."

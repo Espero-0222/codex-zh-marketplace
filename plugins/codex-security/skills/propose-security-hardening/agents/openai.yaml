@@ -1,0 +1,4 @@
+interface:
+  display_name: "提出安全加固方案"
+  short_description: "设计有证据支撑的安全加固选项。"
+  default_prompt: "Use $propose-security-hardening to develop and compare structural security hardening options from these disclosures, findings, or scan results."

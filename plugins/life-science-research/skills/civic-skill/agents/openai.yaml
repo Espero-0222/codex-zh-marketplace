@@ -1,0 +1,3 @@
+interface:
+  display_name: "CIViC"
+  short_description: "获取 CIViC 癌症变异摘要。"

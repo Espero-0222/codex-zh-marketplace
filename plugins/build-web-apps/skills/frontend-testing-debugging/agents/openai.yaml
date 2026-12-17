@@ -1,0 +1,3 @@
+interface:
+  display_name: "前端测试调试"
+  short_description: "通过浏览器优先的测试循环调试并验证前端渲染效果。"

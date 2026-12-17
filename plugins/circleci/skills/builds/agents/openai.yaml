@@ -1,0 +1,3 @@
+interface:
+  display_name: "CircleCI 构建"
+  short_description: "诊断并修复失败的 CircleCI 任务。"

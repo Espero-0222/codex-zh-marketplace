@@ -1,0 +1,3 @@
+interface:
+  display_name: "编写技能"
+  short_description: "在部署前创建并验证技能。"

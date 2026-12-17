@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boltz CLI 配置"
+  short_description: "安装、更新、验证并登录 boltz-api。"
+  default_prompt: "Use $boltz-cli-setup to verify my boltz-api installation and help me install or authenticate it if needed."

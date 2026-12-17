@@ -1,0 +1,3 @@
+interface:
+  display_name: "Shadcn"
+  short_description: "shadcn/ui 专家指南——CLI、组件安装、组合模式、自定义注册表与主题。"

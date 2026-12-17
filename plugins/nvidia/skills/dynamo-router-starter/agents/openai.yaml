@@ -1,0 +1,3 @@
+interface:
+  display_name: "Dynamo 路由入门"
+  short_description: "启动或调整 Dynamo 路由模式并运行端点冒烟检查。"

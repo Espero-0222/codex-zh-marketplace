@@ -1,0 +1,3 @@
+interface:
+  display_name: "分享 Dropbox 内容"
+  short_description: "创建或检查 Dropbox 共享链接，并说明当前共享状态。"

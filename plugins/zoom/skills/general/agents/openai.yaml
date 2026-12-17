@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 综合介绍"
+  short_description: "用于比较产品。"
+policy:
+  allow_implicit_invocation: false

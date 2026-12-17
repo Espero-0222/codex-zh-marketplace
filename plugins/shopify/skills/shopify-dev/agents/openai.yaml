@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify 开发"
+  short_description: "搜索 Shopify 开发者文档。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-dev to search Shopify developer documentation across APIs."

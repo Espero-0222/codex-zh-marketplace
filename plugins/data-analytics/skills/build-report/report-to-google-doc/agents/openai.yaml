@@ -1,0 +1,6 @@
+interface:
+  display_name: "报告转 Google Docs"
+  short_description: "将现有 HTML 分析报告转换为 Google Docs 或 DOCX 文档。"
+  default_prompt: "Convert an existing HTML analytics report into a shareable Google Doc or DOCX deliverable."
+policy:
+  allow_implicit_invocation: false

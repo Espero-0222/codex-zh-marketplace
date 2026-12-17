@@ -1,0 +1,4 @@
+interface:
+  display_name: "CAD 转 SimReady"
+  short_description: "运行从源资产到 SimReady 的流水线。"
+  default_prompt: "Use $omniverse-cad-to-simready to convert a source asset into SimReady output: settle Content Agents readiness first unless property assignment is explicitly skipped, apply material/physics assignment and SimReady conformance, validate the result, and package it when package inputs are provided."

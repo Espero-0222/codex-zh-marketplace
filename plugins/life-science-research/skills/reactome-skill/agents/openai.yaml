@@ -1,0 +1,3 @@
+interface:
+  display_name: "Reactome"
+  short_description: "获取 Reactome 通路摘要。"

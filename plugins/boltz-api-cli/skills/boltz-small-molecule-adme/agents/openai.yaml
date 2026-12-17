@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boltz 小分子 ADME"
+  short_description: "根据 SMILES 预测 ADME（溶解度、渗透性、logD）。"
+  default_prompt: "Use $boltz-small-molecule-adme to estimate cost, confirm spend, and predict ADME for these molecules."

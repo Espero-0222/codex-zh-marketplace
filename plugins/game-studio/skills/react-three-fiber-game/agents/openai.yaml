@@ -1,0 +1,4 @@
+interface:
+  display_name: "React Three Fiber 游戏"
+  short_description: "构建 React 托管的 3D 浏览器游戏。"
+  default_prompt: "Build this 3D browser game with React Three Fiber and keep the 3D runtime aligned with the React app shell."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "检查智能体技能"
+  short_description: "在安装或使用前审查智能体技能。"
+  default_prompt: "Use $check-skills to review this skill file or folder before installation and report the verdict, source evidence, and coverage gaps."

@@ -1,0 +1,27 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Airtable"
+  },
+  "description": "将运营数据和上下文带入对话流程：通过自然语言提问、创建和更新记录、分析数据，还可将 Airtable 中有组织的内容用作其他工作的输入，例如构建落地页。适合需要快速访问结构化内部数据的场景。",
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "composerIcon": "./assets/composer-icon.svg",
+    "defaultPrompt": [
+      "show me a kanban of the product roadmap. What’s at risk? What’s up next?",
+      "which roadmap initiatives should I discuss with the enterprise sales team today?"
+    ],
+    "developerName": "Airtable",
+    "displayName": "Airtable",
+    "logo": "./assets/logo.png",
+    "longDescription": "将运营数据和上下文带入对话流程：通过自然语言提问、创建和更新记录、分析数据，还可将 Airtable 中有组织的内容用作其他工作的输入，例如构建落地页。适合需要快速访问结构化内部数据的场景。Airtable 应用可直接连接你的数据表。",
+    "privacyPolicyURL": "https://www.airtable.com/company/privacy",
+    "shortDescription": "为对话加入结构化数据",
+    "supportURL": "https://support.airtable.com/docs/contacting-airtable-support",
+    "termsOfServiceURL": "https://www.airtable.com/company/tos",
+    "websiteURL": "https://airtable.com"
+  },
+  "name": "airtable",
+  "version": "6.0.1"
+}

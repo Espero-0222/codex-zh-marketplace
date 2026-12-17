@@ -1,0 +1,4 @@
+interface:
+  display_name: "SwiftUI 液态玻璃"
+  short_description: "构建 SwiftUI Liquid Glass 功能。"
+  default_prompt: "Use $swiftui-liquid-glass to implement or review a SwiftUI feature using Liquid Glass APIs."

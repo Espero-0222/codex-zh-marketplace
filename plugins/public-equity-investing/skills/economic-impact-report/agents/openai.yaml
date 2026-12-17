@@ -1,0 +1,5 @@
+interface:
+  display_name: "经济影响报告"
+  short_description: "针对宏观、政策、商品、地缘政治与行业冲击的公开股票影响报告。"
+policy:
+  allow_implicit_invocation: false

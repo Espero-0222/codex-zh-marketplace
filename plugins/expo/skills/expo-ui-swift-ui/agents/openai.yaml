@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo UI SwiftUI"
+  short_description: "在 Expo React Native 应用中使用 @expo/ui/swift-ui 视图与修饰符。"
+  default_prompt: "Use $expo-ui-swift-ui when adding or reviewing @expo/ui/swift-ui Host trees, SwiftUI-like components, modifiers, RNHostView usage, and local Expo-module extensions for missing SwiftUI capabilities."

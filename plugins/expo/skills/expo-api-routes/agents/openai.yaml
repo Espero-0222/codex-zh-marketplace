@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo API 路由"
+  short_description: "为服务端密钥、校验、Webhook、代理和 EAS Hosting 创建 Expo Router API 路由。"
+  default_prompt: "Use $expo-api-routes to design, implement, test, and deploy Expo Router API routes, especially when secrets or server-side validation must stay out of the client."

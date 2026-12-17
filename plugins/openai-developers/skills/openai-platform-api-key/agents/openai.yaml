@@ -1,0 +1,3 @@
+interface:
+  display_name: "OpenAI API 密钥配置"
+  short_description: "安全创建并配置 OpenAI API 密钥。"

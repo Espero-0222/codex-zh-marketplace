@@ -1,0 +1,4 @@
+interface:
+  display_name: "验证安全问题"
+  short_description: "验证指定的安全问题是否真实存在。"
+  default_prompt: "Use $validation to determine whether a given security finding is valid."

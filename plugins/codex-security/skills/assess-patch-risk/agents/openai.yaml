@@ -1,0 +1,4 @@
+interface:
+  display_name: "评估补丁风险"
+  short_description: "评估补丁影响与合并风险。"
+  default_prompt: "Use $assess-patch-risk to trace this exact patch's program impact, regression protection, counterexamples, recoverability, and merge recommendation."

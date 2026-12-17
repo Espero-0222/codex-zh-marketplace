@@ -1,0 +1,5 @@
+interface:
+  display_name: "演示文稿与报告质检"
+  short_description: "在高级评审前对公开股票报告、演示、备忘录和模型输出做初检。"
+policy:
+  allow_implicit_invocation: false

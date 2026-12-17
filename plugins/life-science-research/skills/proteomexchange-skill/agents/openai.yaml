@@ -1,0 +1,3 @@
+interface:
+  display_name: "ProteomeXchange"
+  short_description: "获取 ProteomeXchange PROXI 摘要。"

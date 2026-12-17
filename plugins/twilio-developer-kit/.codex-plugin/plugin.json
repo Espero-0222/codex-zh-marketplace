@@ -1,0 +1,52 @@
+{
+  "name": "twilio-developer-kit",
+  "version": "0.2.2",
+  "description": "Twilio Skills 为 AI 编码智能体提供流程化知识：该用哪些 API、调用顺序以及应避免什么。覆盖消息、语音、Verify、SendGrid 及 30 多种产品。",
+  "author": {
+    "name": "Twilio",
+    "url": "https://www.twilio.com"
+  },
+  "homepage": "https://www.twilio.com/docs",
+  "repository": "https://github.com/twilio/ai",
+  "license": "MIT",
+  "keywords": [
+    "twilio",
+    "sms",
+    "voice",
+    "whatsapp",
+    "rcs",
+    "messaging",
+    "verify",
+    "sendgrid",
+    "email",
+    "compliance",
+    "conversation-relay",
+    "conversation-memory",
+    "conversation-intelligence",
+    "conversation-orchestrator",
+    "agent-connect",
+    "enterprise-knowledge",
+    "apple-messages-for-business",
+    "api"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Twilio 开发者工具包",
+    "shortDescription": "用于 Twilio 开发、调试和发布的技能",
+    "longDescription": "为 AI 编码智能体提供流程化知识，帮助其为任意场景选择正确的 Twilio API。覆盖渠道选择、生产最佳实践、合规要求和常见陷阱，涉及消息、语音、Verify、SendGrid 及 30 多种产品。技能采用渐进式披露架构：智能体启动时只看到轻量元数据，仅在任务匹配时加载完整指南。",
+    "developerName": "Twilio",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.twilio.com",
+    "defaultPrompt": [
+      "Help me send an SMS notification with delivery tracking",
+      "What Twilio API should I use to build a user verification flow?",
+      "How do I register for A2P 10DLC before sending US SMS?"
+    ],
+    "brandColor": "#F22F46",
+    "logo": "./assets/logo.svg"
+  }
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 会议 SDK Web - 客户端视图"
+  short_description: "全页面 Zoom 会议体验。"
+policy:
+  allow_implicit_invocation: false

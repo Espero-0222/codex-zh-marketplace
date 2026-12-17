@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boltz 蛋白质设计"
+  short_description: "设计多肽或抗体结合物。"
+  default_prompt: "Use $boltz-protein-design to estimate cost, confirm spend, and design binders for this target."

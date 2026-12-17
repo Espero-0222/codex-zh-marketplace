@@ -1,0 +1,4 @@
+interface:
+  display_name: "体细胞 DNA 变异"
+  short_description: "深入规划肿瘤-正常或仅肿瘤体细胞变异流程。"
+  default_prompt: "Plan a somatic variant-calling workflow, verify tumor-normal pairing and resources, check public tools, and prepare a preflight-first command."

@@ -1,0 +1,7 @@
+interface:
+  display_name: "投资论点跟踪"
+  short_description: "跨证据、KPI、催化剂、预期、估值跟踪公开股票投资论点状态。"
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false

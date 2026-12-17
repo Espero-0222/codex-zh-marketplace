@@ -1,0 +1,5 @@
+interface:
+  display_name: "首次覆盖报告"
+  short_description: "构建含投资论点、模型、估值、催化剂、风险与目标价的首次覆盖报告。"
+policy:
+  allow_implicit_invocation: false

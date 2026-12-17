@@ -1,0 +1,7 @@
+interface:
+  display_name: "NVIDIA 技能查找器"
+  short_description: "查找并安装相关的 NVIDIA 技能。"
+  default_prompt: "Use $nvidia-skill-finder to find the right NVIDIA agent skill for my task."
+
+policy:
+  allow_implicit_invocation: true

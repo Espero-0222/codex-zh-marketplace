@@ -1,0 +1,4 @@
+interface:
+  display_name: "发现安全漏洞"
+  short_description: "发现安全问题与漏洞。"
+  default_prompt: "Use $finding-discovery to discover security findings in the current repository or a given code change."

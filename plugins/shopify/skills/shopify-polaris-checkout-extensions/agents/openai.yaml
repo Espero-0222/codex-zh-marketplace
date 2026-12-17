@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify Polaris 结账扩展"
+  short_description: "构建结账 UI 扩展。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-polaris-checkout-extensions to build checkout UI extensions."

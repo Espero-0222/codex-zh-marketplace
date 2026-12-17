@@ -1,0 +1,3 @@
+interface:
+  display_name: "CircleCI 配置"
+  short_description: "优化 CircleCI 配置以提升速度与可靠性。"

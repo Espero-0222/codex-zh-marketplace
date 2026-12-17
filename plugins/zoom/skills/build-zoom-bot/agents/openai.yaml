@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 机器人构建"
+  short_description: "用于构建 Zoom 机器人。"
+policy:
+  allow_implicit_invocation: false

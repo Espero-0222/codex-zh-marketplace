@@ -1,0 +1,4 @@
+interface:
+  display_name: "构建原生界面"
+  short_description: "使用 Expo Router 构建具有原生手感的导航、控件、媒体、动画与视觉效果。"
+  default_prompt: "Use $building-native-ui to build or refactor Expo Router UI, choose native-feeling navigation and controls, structure routes, style screens, and decide when Expo Go is enough before creating native builds."

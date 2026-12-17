@@ -1,0 +1,5 @@
+interface:
+  display_name: "情景与敏感性生成器"
+  short_description: "构建情景偏斜、估值敏感性、事件树、流动性与基金经理行动阈值。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: "安全扫描"
+  short_description: "在仓库或选定路径中查找漏洞。"
+  default_prompt: "Use $security-scan to find exploitable vulnerabilities in this repository and show the source evidence."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Supabase"
+  short_description: "处理各类 Supabase 任务：数据库、认证、边缘函数、实时、存储等。"

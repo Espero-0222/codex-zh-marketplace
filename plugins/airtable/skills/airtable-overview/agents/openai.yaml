@@ -1,0 +1,4 @@
+interface:
+  display_name: "Airtable 概览"
+  short_description: "解释 Airtable 数据表、字段、记录、视图和界面。"
+  default_prompt: "Explain how Airtable structures data and which Airtable concepts apply to this task."

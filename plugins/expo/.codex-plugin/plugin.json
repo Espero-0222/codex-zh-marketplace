@@ -1,0 +1,47 @@
+{
+  "name": "expo",
+  "version": "1.0.2",
+  "description": "Expo 官方技能，用于构建、部署、升级和调试 Expo 与 React Native 应用。",
+  "author": {
+    "name": "Expo Team",
+    "email": "support@expo.dev",
+    "url": "https://expo.dev"
+  },
+  "homepage": "https://docs.expo.dev/skills/",
+  "repository": "https://github.com/expo/skills/tree/main/plugins/expo",
+  "license": "MIT",
+  "keywords": [
+    "expo",
+    "react-native",
+    "expo-router",
+    "codex-run-actions",
+    "eas",
+    "mobile",
+    "ios",
+    "android",
+    "deployment",
+    "upgrades",
+    "native-modules"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Expo",
+    "shortDescription": "构建、部署、升级与调试 Expo 和 React Native 应用",
+    "longDescription": "Expo 官方编写的技能，涵盖 Expo Router 界面构建、API 路由编写、数据获取与样式配置、Expo 原生模块开发、开发客户端创建、Expo SDK 升级、Codex 应用 Run 操作接入，以及通过 EAS 工作流、构建、托管、TestFlight、App Store 和 Play Store 部署 Expo 应用。",
+    "developerName": "Expo",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://expo.dev/",
+    "privacyPolicyURL": "https://expo.dev/privacy",
+    "termsOfServiceURL": "https://expo.dev/terms",
+    "defaultPrompt": "Use Expo when building, deploying, upgrading, debugging, or wiring Codex app Run actions for Expo and React Native apps.",
+    "composerIcon": "./assets/expo.png",
+    "logo": "./assets/expo.png",
+    "screenshots": [],
+    "brandColor": "#000020"
+  }
+}

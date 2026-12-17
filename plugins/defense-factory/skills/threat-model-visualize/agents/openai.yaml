@@ -1,0 +1,4 @@
+interface:
+  display_name: "威胁模型浏览器"
+  short_description: "浏览威胁模型、攻击路径与作用域控制措施。"
+  default_prompt: "Use $threat-model-visualize to visualize the threat model from the latest scan of the requested repository."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "财报前瞻"
+  short_description: "完整的财报前预览报告，含预期、情景与电话会问题。"
+policy:
+  allow_implicit_invocation: false

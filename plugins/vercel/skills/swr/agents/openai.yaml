@@ -1,0 +1,3 @@
+interface:
+  display_name: "SWR"
+  short_description: "SWR 数据获取专家指南。"

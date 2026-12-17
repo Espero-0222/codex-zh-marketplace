@@ -1,0 +1,5 @@
+interface:
+  display_name: "催化剂日历"
+  short_description: "构建专业级公开股票市场催化剂日历。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: "鸟枪法宏基因组"
+  short_description: "规划鸟枪法宏基因组分析。"
+  default_prompt: "Inspect my metagenomic FASTQs, resolve host-depletion and database choices, check public tools, and prepare a taxonomic or functional profiling preflight run."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Sentry（只读可观测）"
+  short_description: "只读的 Sentry 可观测性查询。"
+  icon_small: "./assets/sentry-small.svg"
+  icon_large: "./assets/sentry.png"
+  default_prompt: "Investigate this issue in read-only Sentry data and report likely root cause, impact, and next steps."

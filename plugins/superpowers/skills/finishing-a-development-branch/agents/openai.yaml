@@ -1,0 +1,3 @@
+interface:
+  display_name: "收尾开发分支"
+  short_description: "结束实现工作并选择合适的集成路径。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS Memgraph 泄漏检测"
+  short_description: "捕获并证明 iOS 模拟器内存泄漏。"
+  default_prompt: "Use $ios-memgraph-leaks to capture an iOS simulator memgraph, identify retention paths, and verify leak fixes."

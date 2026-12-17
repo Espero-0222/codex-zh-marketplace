@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boltz 小分子筛选"
+  short_description: "针对蛋白质靶点筛选 SMILES 分子库。"
+  default_prompt: "Use $boltz-small-molecule-screen to estimate cost, confirm spend, and rank this compound library."

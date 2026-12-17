@@ -1,0 +1,6 @@
+interface:
+  display_name: "设计 QA"
+  short_description: "将内部原型与视觉源进行 QA 对比。"
+  default_prompt: "Review this prototype against its visual source."
+policy:
+  allow_implicit_invocation: false

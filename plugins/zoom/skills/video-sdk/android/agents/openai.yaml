@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Video SDK（Android）"
+  short_description: "用于构建 Android 自定义视频会话。"
+policy:
+  allow_implicit_invocation: false

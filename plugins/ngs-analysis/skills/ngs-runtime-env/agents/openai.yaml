@@ -1,0 +1,4 @@
+interface:
+  display_name: "NGS 运行环境"
+  short_description: "在安装前检查测序软件包。"
+  default_prompt: "Check which NGS tools already exist locally, then emit an install plan for the missing public packages without installing by default."

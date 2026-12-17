@@ -1,0 +1,4 @@
+interface:
+  display_name: "定义安全策略"
+  short_description: "定义带范围的 SECURITY.md 扫描指引。"
+  default_prompt: "Define or update this repository's SECURITY.md and show the proposed diff."

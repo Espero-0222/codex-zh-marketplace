@@ -1,0 +1,3 @@
+interface:
+  display_name: "物理 AI 神经重建"
+  short_description: "NVIDIA NuRec/NRE 路由：USDZ 渲染、NCore 转换、3DGS、gRPC 传感器仿真等。"

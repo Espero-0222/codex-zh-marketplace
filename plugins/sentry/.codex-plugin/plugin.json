@@ -1,0 +1,40 @@
+{
+  "name": "sentry",
+  "version": "0.1.2",
+  "description": "在 Codex 中查看 Sentry 最近的议题与事件。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://sentry.io/",
+  "repository": "https://github.com/openai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sentry",
+    "observability",
+    "triage"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Sentry",
+    "shortDescription": "查看最近的 Sentry 议题与事件",
+    "longDescription": "使用 Sentry 技能以只读方式查看最近议题、评审事件并总结生产错误。",
+    "developerName": "OpenAI",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://sentry.io/",
+    "privacyPolicyURL": "https://sentry.io/privacy/",
+    "termsOfServiceURL": "https://sentry.io/terms/",
+    "defaultPrompt": [
+      "Inspect recent Sentry issues and summarize the top production errors"
+    ],
+    "composerIcon": "./assets/sentry-small.svg",
+    "logo": "./assets/sentry.png",
+    "screenshots": [],
+    "brandColor": "#362D59"
+  }
+}

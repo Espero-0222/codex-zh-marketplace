@@ -1,0 +1,26 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "monday.com"
+  },
+  "description": "monday.com AI 连接器将核心平台能力直接带给智能体和 AI 助手，支持搜索看板、创建和更新条目与列、分配负责人、设置时间线、发布更新，覆盖团队与部门的工作管理和 CRM 场景，包括线索、联系人与商机管理。连接器还支持基于官方知识库回答问题、规划并构建自动化与多步骤工作流、运行并保存可复用代码操作，以及配置其他 monday.com 智能体。",
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "composerIcon": "./assets/composer-icon.png",
+    "defaultPrompt": [
+      "what can this connector do?"
+    ],
+    "developerName": "monday.com",
+    "displayName": "monday.com",
+    "logo": "./assets/logo.png",
+    "longDescription": "monday.com AI 连接器将核心平台能力直接带给智能体和 AI 助手，支持搜索看板、创建和更新条目与列、分配负责人、设置时间线、发布更新，覆盖活动策划、里程碑与依赖跟踪、工作量管理、审批流与需求收集、项目组合状态同步，以及线索、联系人与商机管理。连接器还支持基于官方知识库回答问题、规划并构建自动化与多步骤工作流、运行并保存可复用代码操作，以及配置其他 monday.com 智能体。",
+    "privacyPolicyURL": "https://monday.com/l/privacy/privacy-policy/",
+    "shortDescription": "管理项目、任务与 CRM",
+    "supportURL": "https://support.monday.com/hc/en-us/requests/new?ticket_form_id=13855862562962",
+    "termsOfServiceURL": "https://monday.com/terms/tos",
+    "websiteURL": "https://monday.com"
+  },
+  "name": "monday-com",
+  "version": "2.0.0"
+}

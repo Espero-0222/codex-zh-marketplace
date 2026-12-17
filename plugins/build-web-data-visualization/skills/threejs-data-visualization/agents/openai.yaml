@@ -1,0 +1,5 @@
+interface:
+  display_name: "Three.js 与 WebGL 数据可视化"
+  short_description: "渲染 WebGL 加速的数据可视化。"
+policy:
+  allow_implicit_invocation: false

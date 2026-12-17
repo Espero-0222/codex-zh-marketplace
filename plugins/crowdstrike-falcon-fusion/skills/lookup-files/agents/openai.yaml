@@ -1,0 +1,3 @@
+interface:
+  display_name: "查找文件管理"
+  short_description: "管理用于 CQL match() 查询的 Falcon Next-Gen SIEM 查找文件（CSV/JSON）。"

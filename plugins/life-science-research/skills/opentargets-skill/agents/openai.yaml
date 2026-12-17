@@ -1,0 +1,3 @@
+interface:
+  display_name: "Open Targets"
+  short_description: "获取 Open Targets 证据摘要。"

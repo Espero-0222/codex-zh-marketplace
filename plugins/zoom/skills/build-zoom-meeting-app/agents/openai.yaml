@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 会议应用构建"
+  short_description: "用于嵌入 Zoom 会议。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,45 @@
+{
+  "name": "crowdstrike-falcon-fusion",
+  "version": "1.4.0",
+  "description": "用于编写、部署和执行 Falcon Fusion 工作流的 CrowdStrike Falcon Fusion 技能。包含实时动作发现、带架构校验的 YAML 编写、工作流导入与发布、执行监控，以及 Falcon Next-Gen SIEM 查找文件。首次使用时会从 PyPI（或 PIP_INDEX_URL）安装 Python 依赖 FalconPy、PyYAML 到 ~/.cache/claude-code-fusion/venv。",
+  "author": {
+    "name": "CrowdStrike",
+    "url": "https://github.com/CrowdStrike"
+  },
+  "homepage": "https://github.com/CrowdStrike/fusion-skills",
+  "repository": "https://github.com/CrowdStrike/fusion-skills",
+  "license": "MIT",
+  "keywords": [
+    "crowdstrike",
+    "falcon",
+    "fusion",
+    "soar",
+    "workflow",
+    "automation",
+    "security"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CrowdStrike Falcon Fusion",
+    "shortDescription": "构建 Falcon Fusion 工作流",
+    "longDescription": "发现实时 Falcon Fusion 动作，编写带架构校验的工作流 YAML，向 CID 导入并发布工作流定义，触发并监控执行，以及管理 Falcon Next-Gen SIEM 查找文件。首次使用时会从 PyPI（或 PIP_INDEX_URL）安装 Python 依赖 FalconPy、PyYAML 到 ~/.cache/claude-code-fusion/venv。",
+    "developerName": "CrowdStrike",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/CrowdStrike/fusion-skills",
+    "privacyPolicyURL": "https://www.crowdstrike.com/en-us/legal/privacy-notice/",
+    "supportURL": "https://github.com/CrowdStrike/fusion-skills/blob/main/SUPPORT.md",
+    "termsOfServiceURL": "https://www.crowdstrike.com/en-us/legal/terms-conditions/",
+    "defaultPrompt": [
+      "Create a Falcon Fusion workflow",
+      "Automate a CrowdStrike response",
+      "Troubleshoot a Fusion workflow"
+    ],
+    "brandColor": "#E01F3D",
+    "composerIcon": "./assets/crowdstrike-logo.png",
+    "logo": "./assets/crowdstrike-logo.png"
+  }
+}

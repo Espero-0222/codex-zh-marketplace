@@ -1,0 +1,3 @@
+interface:
+  display_name: "Canva 批量创建"
+  short_description: "使用品牌模板从表格数据批量生成设计，每行一个设计。"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Next.js 缓存组件"
+  short_description: "Next.js 16 缓存组件与 PPR 专家指南。"

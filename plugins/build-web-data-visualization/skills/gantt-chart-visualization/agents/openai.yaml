@@ -1,0 +1,5 @@
+interface:
+  display_name: "甘特图可视化"
+  short_description: "设计并实现甘特图与进度可视化。"
+policy:
+  allow_implicit_invocation: false

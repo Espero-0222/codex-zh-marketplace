@@ -1,0 +1,3 @@
+interface:
+  display_name: "调查模式"
+  short_description: "编排式调试协调器。"

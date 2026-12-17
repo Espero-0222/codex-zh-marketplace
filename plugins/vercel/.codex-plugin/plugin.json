@@ -1,0 +1,54 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Vercel Labs",
+    "url": "https://github.com/vercel"
+  },
+  "description": "构建并部署 Web 应用与智能体。",
+  "homepage": "https://vercel.com/",
+  "interface": {
+    "brandColor": "#000000",
+    "brandColorDark": "#FFFFFF",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "category": "Developer Tools",
+    "composerIcon": "./assets/composer-icon.png",
+    "defaultPrompt": [
+      "Audit this repo for Vercel deployment risks",
+      "Which Vercel tools fit this app best",
+      "Help wire the Vercel app into this workflow"
+    ],
+    "developerName": "Vercel Labs",
+    "displayName": "Vercel",
+    "logo": "./assets/logo.png",
+    "longDescription": "通过精选技能和已连接的 Vercel 应用，将 Vercel 生态指南带入 Codex。将上游 vercel/vercel-plugin 的技能、智能体与命令打包到本地 vercel 插件身份下，用于 Codex 插件市场。",
+    "privacyPolicyURL": "https://vercel.com/legal/privacy-policy",
+    "screenshots": [],
+    "shortDescription": "构建并部署 Web 应用与智能体",
+    "termsOfServiceURL": "https://vercel.com/legal/terms",
+    "websiteURL": "https://vercel.com/"
+  },
+  "keywords": [
+    "vercel",
+    "nextjs",
+    "ai-sdk",
+    "turborepo",
+    "turbopack",
+    "workflow",
+    "deployment",
+    "edge-functions",
+    "serverless",
+    "ai-gateway",
+    "chat-sdk",
+    "chat-bot",
+    "slack-bot",
+    "discord-bot"
+  ],
+  "license": "Apache-2.0",
+  "name": "vercel",
+  "repository": "https://github.com/vercel/vercel-plugin",
+  "skills": "./skills/",
+  "version": "0.21.4"
+}

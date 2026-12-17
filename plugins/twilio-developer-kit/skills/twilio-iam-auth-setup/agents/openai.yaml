@@ -1,0 +1,6 @@
+interface:
+  display_name: "Twilio IAM 认证配置"
+  short_description: "twilio-iam-auth-setup 的 Twilio 技能指导。"
+  icon_small: "../../assets/logo.svg"
+  icon_large: "../../assets/logo.svg"
+  brand_color: "#F22F46"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "应用审计"
+  short_description: "审计现有 Falcon Foundry 应用中的反模式并修复安全项。"

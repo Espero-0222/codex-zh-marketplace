@@ -1,0 +1,6 @@
+interface:
+  display_name: "跟踪发现"
+  short_description: "在 Linear、Jira、GitHub Issue 或安全公告草稿中跟踪发现。"
+  default_prompt: "Track validated Codex Security findings. Show a reviewable dry run before writing."
+policy:
+  allow_implicit_invocation: true

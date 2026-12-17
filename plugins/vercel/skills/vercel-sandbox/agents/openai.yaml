@@ -1,0 +1,3 @@
+interface:
+  display_name: "Vercel Sandbox"
+  short_description: "Vercel Sandbox 指南——用于安全运行不可信代码的临时 Firecracker 微虚拟机。"

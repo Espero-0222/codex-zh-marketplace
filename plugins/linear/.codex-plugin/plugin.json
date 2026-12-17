@@ -1,0 +1,35 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Linear Orbit, Inc",
+    "url": "https://linear.app/"
+  },
+  "description": "搜索、创建和更新 Linear 议题、项目与计划，起草 PRD、撰写进展更新、分析客户需求，并让计划保持最新。",
+  "homepage": "https://linear.app/",
+  "interface": {
+    "brandColor": "#5E6AD2",
+    "brandColorDark": "#5E6AD2",
+    "capabilities": [],
+    "category": "Productivity",
+    "composerIcon": "./assets/composer-icon.svg",
+    "defaultPrompt": [
+      "Triage or update relevant issues for this task with clear next actions"
+    ],
+    "developerName": "Linear Orbit, Inc",
+    "displayName": "Linear",
+    "logo": "./assets/logo.png",
+    "longDescription": "在 Codex 中管理 Linear 的议题、项目与团队工作流。",
+    "privacyPolicyURL": "https://linear.app/privacy",
+    "screenshots": [],
+    "shortDescription": "规划并构建产品",
+    "supportURL": "https://linear.app/contact",
+    "termsOfServiceURL": "https://linear.app/terms",
+    "websiteURL": "https://linear.app/"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "name": "linear",
+  "repository": "https://github.com/openai/openai/tree/master/chatgpt/oai-maintained-plugins/plugins/linear",
+  "version": "5.0.1"
+}

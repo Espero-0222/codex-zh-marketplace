@@ -1,0 +1,3 @@
+interface:
+  display_name: "Stripe Connect 推荐"
+  short_description: "针对 Stripe Connect 配置、收费模式、平台与分账需求给出集成建议。"

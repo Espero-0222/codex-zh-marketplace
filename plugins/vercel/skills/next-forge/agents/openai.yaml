@@ -1,0 +1,3 @@
+interface:
+  display_name: "Next Forge"
+  short_description: "next-forge 专家指南——Vercel 的生产级 Turborepo 单仓库 SaaS 模板。"

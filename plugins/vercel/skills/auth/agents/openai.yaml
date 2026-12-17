@@ -1,0 +1,3 @@
+interface:
+  display_name: "认证"
+  short_description: "认证集成指南——Clerk、Descope 与 Auth0 的 Next.js 配置。"

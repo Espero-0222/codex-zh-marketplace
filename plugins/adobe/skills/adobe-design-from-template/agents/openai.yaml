@@ -1,0 +1,5 @@
+interface:
+  display_name: "模板设计"
+  short_description: "使用 Adobe Express 模板创建设计作品。"
+  icon_small: "./assets/icon-small.svg"
+  icon_large: "./assets/icon-large.svg"

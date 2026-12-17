@@ -1,0 +1,4 @@
+interface:
+  display_name: "SwiftUI 性能审计"
+  short_description: "审计 SwiftUI 运行时性能。"
+  default_prompt: "Use $swiftui-performance-audit to review this SwiftUI code for performance issues and suggest concrete fixes."

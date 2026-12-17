@@ -1,0 +1,3 @@
+interface:
+  display_name: "AlphaFold"
+  short_description: "获取 AlphaFold 结构摘要。"

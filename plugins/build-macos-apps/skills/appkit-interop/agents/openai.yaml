@@ -1,0 +1,4 @@
+interface:
+  display_name: "AppKit 互操作"
+  short_description: "将 SwiftUI 桥接到 AppKit，实现原生 macOS 行为。"
+  default_prompt: "Use $appkit-interop to choose the smallest AppKit bridge, keep SwiftUI as the source of truth, and implement macOS-specific behavior that SwiftUI does not model cleanly."

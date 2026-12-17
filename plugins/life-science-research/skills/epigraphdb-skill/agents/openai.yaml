@@ -1,0 +1,3 @@
+interface:
+  display_name: "EpiGraphDB"
+  short_description: "获取 EpiGraphDB 证据摘要。"

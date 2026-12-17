@@ -1,0 +1,6 @@
+interface:
+  display_name: "收集业务背景"
+  short_description: "在分析前收集产品与业务背景信息。"
+  default_prompt: "Gather the product and business context needed to frame this analysis accurately."
+policy:
+  allow_implicit_invocation: true

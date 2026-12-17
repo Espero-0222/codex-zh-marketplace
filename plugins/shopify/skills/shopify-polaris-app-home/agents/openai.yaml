@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shopify Polaris 应用主页"
+  short_description: "构建嵌入式管理应用界面。"
+  brand_color: "#008060"
+  default_prompt: "Use $shopify-polaris-app-home to build a Shopify embedded app home UI."

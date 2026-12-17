@@ -1,0 +1,3 @@
+interface:
+  display_name: "评估技能"
+  short_description: "评估本地 Codex 技能。"

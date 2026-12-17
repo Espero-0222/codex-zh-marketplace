@@ -1,0 +1,3 @@
+interface:
+  display_name: "cBioPortal"
+  short_description: "获取 cBioPortal 研究与突变摘要。"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "AIQ 研究"
+  short_description: "通过可访问的 NVIDIA AI-Q Blueprint 后端执行深度研究。"

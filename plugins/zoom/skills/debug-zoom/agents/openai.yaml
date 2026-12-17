@@ -1,0 +1,5 @@
+interface:
+  display_name: "调试 Zoom"
+  short_description: "用于排查问题。"
+policy:
+  allow_implicit_invocation: false

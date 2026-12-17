@@ -1,0 +1,4 @@
+interface:
+  display_name: "扩增子微生物组"
+  short_description: "规划 16S/ITS/扩增子微生物组分析。"
+  default_prompt: "Inspect my amplicon FASTQs and metadata, resolve primers and taxonomy database choices, and prepare a public pipeline preflight run."

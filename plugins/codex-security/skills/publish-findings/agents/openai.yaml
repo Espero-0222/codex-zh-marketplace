@@ -1,0 +1,6 @@
+interface:
+  display_name: "发布发现"
+  short_description: "导入并发布已存储的扫描器发现。"
+  default_prompt: "Use $publish-findings to import the selected scanner findings or publish a selection from my local workbench."
+policy:
+  allow_implicit_invocation: true

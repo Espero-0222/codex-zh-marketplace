@@ -1,0 +1,3 @@
+interface:
+  display_name: "Dropbox 内容清理"
+  short_description: "识别过期、重复、临时或不需要的文件，仅在确认后删除。"

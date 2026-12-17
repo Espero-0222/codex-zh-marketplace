@@ -1,0 +1,7 @@
+interface:
+  display_name: "财务数据规范化"
+  short_description: "将杂乱的公开股票财务源数据规范化为可建模的长表输出。"
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false

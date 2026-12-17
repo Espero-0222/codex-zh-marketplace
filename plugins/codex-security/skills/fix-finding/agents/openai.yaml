@@ -1,0 +1,4 @@
+interface:
+  display_name: "修复安全问题"
+  short_description: "修复并验证指定的安全问题。"
+  default_prompt: "Use $fix-finding to fix a given security finding and verify the issue no longer reproduces."

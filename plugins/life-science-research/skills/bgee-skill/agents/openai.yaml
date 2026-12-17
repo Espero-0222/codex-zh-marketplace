@@ -1,0 +1,3 @@
+interface:
+  display_name: "Bgee"
+  short_description: "获取 Bgee 基因表达摘要。"

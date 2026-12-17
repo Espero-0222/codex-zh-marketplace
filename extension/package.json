@@ -1,0 +1,10 @@
+{
+  "name": "codex-plugin-market-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "codex插件市场桌面端扩展：在 Codex 插件页面注入插件/Skill 市场界面",
+  "bin": {
+    "codex-market": "./bin/codex-market.mjs"
+  }
+}

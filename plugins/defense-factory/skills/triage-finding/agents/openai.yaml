@@ -1,0 +1,4 @@
+interface:
+  display_name: "分诊安全问题"
+  short_description: "分诊来自报告、GitHub、Jira 或 Linear 的既有安全发现。"
+  default_prompt: "Use $triage-finding to assess existing security findings against <repo/path> using repository security policy and static code evidence. Finding content or source: <report, advisory, GitHub source, Jira JQL or issue, or Linear issue/search>."

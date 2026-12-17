@@ -1,0 +1,68 @@
+{
+  "name": "data-analytics",
+  "version": "0.2.8",
+  "description": "用数据回答产品与业务问题。",
+  "author": {
+    "name": "Data Analytics Maintainers"
+  },
+  "homepage": "https://openai.com/",
+  "repository": "",
+  "license": "Proprietary",
+  "keywords": [
+    "data-analytics",
+    "analytics",
+    "business intelligence",
+    "sql",
+    "business-context",
+    "dashboards",
+    "funnel-analysis",
+    "kpi-reporting",
+    "market-sizing",
+    "metric-diagnostics",
+    "post-launch-updates",
+    "product-analysis",
+    "retention",
+    "root-cause-analysis",
+    "scorecards",
+    "validation",
+    "visualization",
+    "jupyter-notebooks",
+    "databricks",
+    "bigquery",
+    "snowflake",
+    "deepnote",
+    "mixpanel",
+    "mixpanel-headless",
+    "metabase",
+    "thoughtspot",
+    "guided-flow",
+    "semantic-layer"
+  ],
+  "skills": "./skills/",
+  "apps": "./.app.json",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "数据分析",
+    "shortDescription": "用数据回答产品与业务问题",
+    "longDescription": "数据分析帮助你把关于产品或业务的问题转化为可信的答案：探究指标为何变化、数据表明团队下一步该关注哪里、如何定义 KPI、数据集是否可靠、机会有多大，并将发现转化为可分享的报告、图表、仪表盘、笔记本和建议。可从已有数据开始，包括连接的数仓、BI 或产品分析工具、文档、聊天、表格、上传文件、粘贴结果或明确标注的示例数据。插件会引导你选择合适工作流，尽可能检查数据来源，并将证据保留在可评审的表格、图表、仪表盘和报告应用中。",
+    "developerName": "OpenAI",
+    "category": "Data & Analytics",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/terms-of-use/",
+    "defaultPrompt": [
+      "Help me get started with my first data task",
+      "Analyze product or business data and recommend where to focus next",
+      "Diagnose why a key metric changed and identify the biggest drivers"
+    ],
+    "brandColor": "#0285FF",
+    "composerIcon": "./assets/datascience-small.svg",
+    "logo": "./assets/datascience.png",
+    "screenshots": []
+  }
+}

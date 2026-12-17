@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boltz 结构与结合"
+  short_description: "预测复合物并评估 Boltz 结合任务。"
+  default_prompt: "Use $boltz-structure-and-binding to predict this complex and download the resulting structures."

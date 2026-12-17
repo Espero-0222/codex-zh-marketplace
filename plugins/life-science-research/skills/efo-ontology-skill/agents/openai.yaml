@@ -1,0 +1,3 @@
+interface:
+  display_name: "EFO 本体"
+  short_description: "解析 EFO 术语与本体扩展。"

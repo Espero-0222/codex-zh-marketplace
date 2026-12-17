@@ -1,0 +1,43 @@
+{
+  "name": "crowdstrike-falcon-foundry",
+  "version": "1.7.1",
+  "description": "使用针对 UI、函数、集合、Falcon Fusion SOAR 工作流、安全和 OpenAPI 集成的专业指导，创建、验证、部署并排查 Falcon Foundry 应用。首次使用时会从 PyPI（或 PIP_INDEX_URL）安装 Python 依赖 FalconPy、PyYAML 到 ~/.cache/claude-code-foundry/venv。",
+  "author": {
+    "name": "CrowdStrike",
+    "url": "https://github.com/CrowdStrike"
+  },
+  "homepage": "https://github.com/CrowdStrike/foundry-skills",
+  "repository": "https://github.com/CrowdStrike/foundry-skills",
+  "license": "MIT",
+  "keywords": [
+    "crowdstrike",
+    "falcon",
+    "foundry",
+    "cybersecurity",
+    "workflows"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CrowdStrike Falcon Foundry",
+    "shortDescription": "构建 Falcon Foundry 应用",
+    "longDescription": "使用针对 UI、函数、集合、Falcon Fusion SOAR 工作流、安全和 OpenAPI 集成的专业指导，创建、验证、部署并排查 Falcon Foundry 应用。首次使用时会从 PyPI（或 PIP_INDEX_URL）安装 Python 依赖 FalconPy、PyYAML 到 ~/.cache/claude-code-foundry/venv。",
+    "developerName": "CrowdStrike",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/CrowdStrike/foundry-skills",
+    "privacyPolicyURL": "https://www.crowdstrike.com/en-us/legal/privacy-notice/",
+    "supportURL": "https://github.com/CrowdStrike/foundry-skills/blob/main/SUPPORT.md",
+    "termsOfServiceURL": "https://www.crowdstrike.com/en-us/legal/terms-conditions/",
+    "defaultPrompt": [
+      "Create a Falcon Foundry app",
+      "Add a Falcon Foundry capability",
+      "Troubleshoot a Falcon Foundry app"
+    ],
+    "brandColor": "#E01F3D",
+    "composerIcon": "./assets/crowdstrike-logo.png",
+    "logo": "./assets/crowdstrike-logo.png"
+  }
+}

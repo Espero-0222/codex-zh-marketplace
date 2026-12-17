@@ -1,0 +1,5 @@
+interface:
+  display_name: "DCF 模型构建器"
+  short_description: "构建公式优先的公开股票 DCF 工作簿，含 FCFF/FCFE、WACC、敏感性分析等。"
+policy:
+  allow_implicit_invocation: false

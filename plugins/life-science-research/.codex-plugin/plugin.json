@@ -1,0 +1,53 @@
+{
+  "name": "life-science-research",
+  "version": "1.0.3",
+  "description": "生命科学研究工作流，包含查询路由、证据综合，以及跨遗传学、组学、生物学、化学、结构、临床证据和公共数据集发现的可选并行子智能体分析。",
+  "author": {
+    "name": "OpenAI"
+  },
+  "homepage": "https://github.com/openai/openai/tree/master/plugins/life-science-research",
+  "repository": "https://github.com/openai/openai/tree/master/plugins/life-science-research",
+  "license": "Proprietary",
+  "keywords": [
+    "life-science",
+    "research",
+    "bioinformatics",
+    "human-genetics",
+    "functional-genomics",
+    "transcriptomics",
+    "proteomics",
+    "metabolomics",
+    "clinical-research",
+    "drug-discovery",
+    "skill-routing",
+    "evidence-synthesis",
+    "parallel-analysis",
+    "gwas",
+    "variant-interpretation",
+    "pathway-biology",
+    "protein-structure"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "生命科学研究",
+    "shortDescription": "生命科学综合研究，含路由、证据综合与可选并行子智能体分析",
+    "longDescription": "内部生命科学研究工作流，帮助 Codex 理解用户研究问题、规范化相关实体、选择合适技能，并综合公共资源中带证据的答案。插件覆盖人类遗传学、功能基因组学、表达、通路、蛋白质结构、化学、药理学、文献、临床证据和公共研究数据集发现，提供面向广泛任务的研究路由入口，以及在证据线索独立时可选的子智能体并行工作。",
+    "developerName": "OpenAI",
+    "category": "Education & Research",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/row-privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/row-terms-of-use/",
+    "defaultPrompt": [
+      "Use relevant skills and databases to support life-science research tasks."
+    ],
+    "brandColor": "#166534",
+    "composerIcon": "./assets/app-icon.png",
+    "logo": "./assets/app-icon.png",
+    "screenshots": []
+  }
+}

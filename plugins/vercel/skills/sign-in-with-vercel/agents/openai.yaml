@@ -1,0 +1,3 @@
+interface:
+  display_name: "使用 Vercel 登录"
+  short_description: "Sign in with Vercel 指南——通过 Vercel 账号进行 OAuth 2.0/OIDC 认证。"

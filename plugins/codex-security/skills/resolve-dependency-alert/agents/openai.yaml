@@ -1,0 +1,4 @@
+interface:
+  display_name: "处理依赖告警"
+  short_description: "追踪存在漏洞的软件包并准备兼容升级。"
+  default_prompt: "Use $resolve-dependency-alert to check which versions this alert affects and recommend a fix."

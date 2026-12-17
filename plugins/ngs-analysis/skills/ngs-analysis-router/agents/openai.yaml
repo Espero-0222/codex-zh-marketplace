@@ -1,0 +1,4 @@
+interface:
+  display_name: "NGS 路由"
+  short_description: "将测序输入路由到合适的公共分析流程。"
+  default_prompt: "Inspect my sequencing inputs, ask only the missing essential questions, choose the right public pipeline, and produce a preflight-first analysis plan."

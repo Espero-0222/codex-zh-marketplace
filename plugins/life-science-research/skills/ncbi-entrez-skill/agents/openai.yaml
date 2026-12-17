@@ -1,0 +1,3 @@
+interface:
+  display_name: "NCBI Entrez"
+  short_description: "获取 NCBI Entrez 搜索与元数据摘要。"

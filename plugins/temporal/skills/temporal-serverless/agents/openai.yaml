@@ -1,0 +1,5 @@
+interface:
+  display_name: "Temporal 无服务器"
+  short_description: "在无服务器计算上部署并运行 Temporal Worker。"
+policy:
+  allow_implicit_invocation: false

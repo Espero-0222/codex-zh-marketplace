@@ -1,0 +1,52 @@
+{
+  "name": "github",
+  "version": "0.1.12",
+  "description": "通过混合式 GitHub 连接器与 CLI 工作流查看仓库、分诊拉取请求与议题、调试 CI，并发布改动。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://github.com/",
+  "repository": "https://github.com/openai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "microsoft",
+    "git",
+    "repositories",
+    "source control",
+    "pull requests",
+    "github actions",
+    "ci/cd",
+    "pull-request",
+    "code-review",
+    "issues",
+    "ci",
+    "actions"
+  ],
+  "apps": "./.app.json",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "GitHub",
+    "shortDescription": "分诊 PR、Issue、CI 与发布流程",
+    "longDescription": "通过连接器优先、必要时回退到 CLI 的工作流，使用 GitHub 查看仓库、评审拉取请求、处理反馈、调试失败的 Actions 检查，并准备待评审的代码改动。",
+    "developerName": "OpenAI",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/",
+    "privacyPolicyURL": "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement",
+    "termsOfServiceURL": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "defaultPrompt": [
+      "Inspect PRs, triage issues, debug failing checks, and prepare code changes for review"
+    ],
+    "composerIcon": "./assets/github-small.svg",
+    "logo": "./assets/github.png",
+    "logoDark": "./assets/github-dark.png",
+    "screenshots": [],
+    "brandColor": "#24292F"
+  }
+}

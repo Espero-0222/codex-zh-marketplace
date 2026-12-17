@@ -1,0 +1,5 @@
+interface:
+  display_name: "构建 Zoom Phone 集成"
+  short_description: "用于构建 Zoom Phone 集成。"
+policy:
+  allow_implicit_invocation: false

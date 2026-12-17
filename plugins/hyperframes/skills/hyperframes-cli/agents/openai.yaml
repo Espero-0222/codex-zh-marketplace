@@ -1,0 +1,3 @@
+interface:
+  display_name: "HyperFrames CLI"
+  short_description: "HyperFrames 命令行工具：初始化、检查、预览、渲染、转录、配音等。"

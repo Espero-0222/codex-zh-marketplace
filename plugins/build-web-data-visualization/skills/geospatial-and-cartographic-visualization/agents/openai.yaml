@@ -1,0 +1,5 @@
+interface:
+  display_name: "地理空间与地图可视化"
+  short_description: "设计地理空间与制图可视化。"
+policy:
+  allow_implicit_invocation: false

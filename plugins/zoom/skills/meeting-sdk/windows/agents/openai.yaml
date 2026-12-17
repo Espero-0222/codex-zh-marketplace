@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 会议 SDK（Windows）"
+  short_description: "面向 Windows 的原生 C++ 会议 SDK。"
+policy:
+  allow_implicit_invocation: false

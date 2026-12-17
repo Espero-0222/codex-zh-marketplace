@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boltz 小分子设计"
+  short_description: "为蛋白质靶点设计新配体。"
+  default_prompt: "Use $boltz-small-molecule-design to estimate cost, confirm spend, and design ligands for this target."

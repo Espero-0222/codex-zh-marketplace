@@ -1,0 +1,3 @@
+interface:
+  display_name: "CDN 缓存"
+  short_description: "Vercel CDN 缓存与缓存调试专家指南。"

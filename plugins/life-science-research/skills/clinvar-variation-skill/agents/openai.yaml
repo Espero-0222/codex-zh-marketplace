@@ -1,0 +1,3 @@
+interface:
+  display_name: "ClinVar / NCBI Variation"
+  short_description: "获取 ClinVar 与 NCBI Variation 摘要。"

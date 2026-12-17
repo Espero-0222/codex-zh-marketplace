@@ -1,0 +1,7 @@
+interface:
+  display_name: "Google 表格"
+  short_description: "查找表格、查看区域并规划批量更新。"
+  icon_small: "./assets/google-sheets-small.svg"
+  icon_large: "./assets/google-sheets.png"
+  brand_color: "#0F9D58"
+  default_prompt: "Use $google-sheets to find the right spreadsheet, inspect a range, search rows, or plan an exact batch_update."

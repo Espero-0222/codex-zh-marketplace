@@ -1,0 +1,4 @@
+interface:
+  display_name: "SwiftUI 界面模式"
+  short_description: "应用实用的 SwiftUI 界面模式。"
+  default_prompt: "Use $swiftui-ui-patterns to design or refactor this SwiftUI UI with strong default patterns."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "投资想法生成"
+  short_description: "专业级公开股票市场想法漏斗。"
+policy:
+  allow_implicit_invocation: false

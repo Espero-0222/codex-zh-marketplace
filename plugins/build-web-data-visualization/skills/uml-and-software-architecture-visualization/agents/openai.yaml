@@ -1,0 +1,5 @@
+interface:
+  display_name: "UML 与软件架构可视化"
+  short_description: "设计并实现 UML 与软件架构图。"
+policy:
+  allow_implicit_invocation: false

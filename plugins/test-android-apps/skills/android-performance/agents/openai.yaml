@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android 性能"
+  short_description: "采集 Android CPU、帧率、内存与启动跟踪。"
+  default_prompt: "Use $android-performance to profile a focused Android app flow and summarize CPU, frame, memory, or trace evidence."

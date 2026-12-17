@@ -1,0 +1,6 @@
+interface:
+  display_name: "Twilio ISV 短信最佳实践"
+  short_description: "twilio-isv-sms-best-practices 的 Twilio 技能指导。"
+  icon_small: "../../assets/logo.svg"
+  icon_large: "../../assets/logo.svg"
+  brand_color: "#F22F46"

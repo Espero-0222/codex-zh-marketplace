@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS ETTrace 性能分析"
+  short_description: "用 ETTrace 分析已符号化的 iOS 模拟器执行流。"
+  default_prompt: "Use $ios-ettrace-performance to capture a focused iOS simulator ETTrace profile and identify time-heavy stacks."

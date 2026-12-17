@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom 会议 SDK（macOS）"
+  short_description: "用于 macOS 原生应用嵌入 Zoom 会议。"
+policy:
+  allow_implicit_invocation: false

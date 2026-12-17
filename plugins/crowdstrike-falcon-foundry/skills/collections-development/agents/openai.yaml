@@ -1,0 +1,3 @@
+interface:
+  display_name: "集合开发"
+  short_description: "为 Falcon Foundry 应用设计 JSON Schema 集合与增删改查模式。"

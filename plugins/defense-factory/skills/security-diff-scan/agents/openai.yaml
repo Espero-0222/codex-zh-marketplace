@@ -1,0 +1,4 @@
+interface:
+  display_name: "安全差异扫描"
+  short_description: "对 Git 差异执行安全审查。"
+  default_prompt: "Use $defense-factory:security-diff-scan to review this PR, commit, branch diff, or working-tree patch. Cover all in-scope changed files and complete the required scan phases."

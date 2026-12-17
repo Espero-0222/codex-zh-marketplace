@@ -1,0 +1,3 @@
+interface:
+  display_name: "Figma SwiftUI 互转"
+  short_description: "在 Figma 设计与 SwiftUI 之间双向转换。"

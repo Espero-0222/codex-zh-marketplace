@@ -1,0 +1,3 @@
+interface:
+  display_name: "Figma 生成设计"
+  short_description: "将应用页面、视图或多区块布局写入 Figma 并组装设计系统组件。"

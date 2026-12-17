@@ -1,0 +1,3 @@
+interface:
+  display_name: "沙箱 SDK"
+  short_description: "构建安全的沙箱化代码执行环境。"

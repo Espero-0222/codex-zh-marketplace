@@ -1,0 +1,5 @@
+interface:
+  display_name: "数据可视化测试"
+  short_description: "测试数据可视化与仪表盘。"
+policy:
+  allow_implicit_invocation: false

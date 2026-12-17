@@ -1,0 +1,3 @@
+interface:
+  display_name: "指标包设计器"
+  short_description: "为 plugin-eval 设计自定义指标包。"

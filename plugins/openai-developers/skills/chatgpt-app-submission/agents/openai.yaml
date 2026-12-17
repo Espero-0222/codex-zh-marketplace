@@ -1,0 +1,3 @@
+interface:
+  display_name: "ChatGPT 应用提交"
+  short_description: "检查应用代码库并生成提交所需的配置、用例与检查结果。"

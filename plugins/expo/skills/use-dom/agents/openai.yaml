@@ -1,0 +1,4 @@
+interface:
+  display_name: "使用 DOM"
+  short_description: "使用 Expo DOM 组件在原生 WebView 中运行 Web React 代码，并在 Web 端保持不变。"
+  default_prompt: "Use $use-dom to migrate web components into Expo via 'use dom', configure DOM props, expose native actions safely, use web-only libraries, and keep DOM components separate from native routes."

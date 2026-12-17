@@ -1,0 +1,6 @@
+interface:
+  display_name: "获取上下文"
+  short_description: "在设计或构建前确认 Product Design 简报。"
+  default_prompt: "Let's design an app for my idea"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: "液态玻璃"
+  short_description: "采用现代 macOS SwiftUI 设计与 Liquid Glass。"
+  default_prompt: "Use $liquid-glass to modernize this macOS SwiftUI UI, remove custom chrome that fights system glass, and adopt Liquid Glass in app structure, toolbars, search, controls, and custom surfaces."

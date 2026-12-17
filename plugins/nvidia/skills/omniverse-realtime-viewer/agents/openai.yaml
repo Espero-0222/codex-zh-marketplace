@@ -1,0 +1,4 @@
+interface:
+  display_name: "Omniverse 实时查看器"
+  short_description: "使用 OV 技能包构建 RTX 渲染的 USD 查看器应用。"
+  default_prompt: "Build an Omniverse Realtime Viewer app using ovrtx for USD rendering and the appropriate focused references for delivery, UI, interaction, and validation."

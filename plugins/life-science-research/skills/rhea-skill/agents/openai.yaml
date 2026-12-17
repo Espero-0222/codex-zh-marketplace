@@ -1,0 +1,3 @@
+interface:
+  display_name: "Rhea"
+  short_description: "获取 Rhea 反应摘要。"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Daybreak 红队独立行动"
+  short_description: "在 Linux 上运行经授权的安全评估。"

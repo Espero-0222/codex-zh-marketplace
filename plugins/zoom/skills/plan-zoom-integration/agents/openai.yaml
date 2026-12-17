@@ -1,0 +1,5 @@
+interface:
+  display_name: "规划 Zoom 集成"
+  short_description: "用于规划 Zoom 集成方案。"
+policy:
+  allow_implicit_invocation: false

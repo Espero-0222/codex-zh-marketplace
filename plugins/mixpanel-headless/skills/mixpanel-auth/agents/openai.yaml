@@ -1,0 +1,3 @@
+interface:
+  display_name: "Mixpanel 认证"
+  short_description: "管理 Mixpanel Headless 认证：会话、账号、OAuth、项目与凭据。"

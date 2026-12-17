@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daybreak 红队支持包"
+  short_description: "收集评估诊断信息以支持排查。"
+  default_prompt: "Use $csr-support-bundle to collect available evidence for this assessment into a local support bundle."

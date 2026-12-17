@@ -1,0 +1,3 @@
+interface:
+  display_name: "ENCODE"
+  short_description: "获取 ENCODE 数据集摘要。"

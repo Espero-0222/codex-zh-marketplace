@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bulk RNA-seq 计数"
+  short_description: "面向 bulk RNA-seq 的 FASTQ 到计数处理与深入质控。"
+  default_prompt: "Plan a bulk RNA-seq count-generation workflow, validate strandedness and references, check public tools, and prepare a preflight-first command."

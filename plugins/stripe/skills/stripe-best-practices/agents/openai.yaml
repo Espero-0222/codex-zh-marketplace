@@ -1,0 +1,3 @@
+interface:
+  display_name: "Stripe 最佳实践"
+  short_description: "指导 Stripe 集成决策，涵盖 API 选择、Connect、订阅、税务与安全。"

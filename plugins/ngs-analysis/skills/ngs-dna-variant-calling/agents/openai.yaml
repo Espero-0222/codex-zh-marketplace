@@ -1,0 +1,4 @@
+interface:
+  display_name: "DNA 变异"
+  short_description: "规划 WGS/WES/panel 变异检测。"
+  default_prompt: "Classify my DNA sequencing run, choose germline, somatic, or UMI-panel routing, collect required parameters, check public tools, and prepare a preflight-first plan."

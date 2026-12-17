@@ -1,0 +1,10 @@
+interface:
+  display_name: "Twilio AI 智能体架构"
+  short_description: "规划 AI 对话智能体，根据场景复杂度、入口和客户画像推荐 Twilio Conversations 架构。"
+  icon_small: "./assets/icon-small.png"
+  icon_large: "./assets/icon-large.png"
+  brand_color: "#EF223A"
+  default_prompt: "How do I build an AI agent that is context aware across channels on Twilio?"
+
+policy:
+  allow_implicit_invocation: true

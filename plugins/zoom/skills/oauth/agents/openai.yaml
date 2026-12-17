@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom OAuth"
+  short_description: "用于实现 OAuth。"
+policy:
+  allow_implicit_invocation: false

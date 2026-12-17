@@ -1,0 +1,45 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "email": "support@supabase.io",
+    "name": "Supabase",
+    "url": "https://supabase.com"
+  },
+  "description": "直接通过对话管理 Supabase 项目：在 PostgreSQL 数据库上执行 SQL 查询、设计和修改表结构、部署无服务器边缘函数、配置用户认证、查看实时日志、创建并应用数据库迁移，以及管理开发分支。",
+  "homepage": "https://supabase.com",
+  "interface": {
+    "brandColor": "#3ECE8E",
+    "brandColorDark": "#3ECE8E",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "Use Supabase to set up Auth and protected routes for my app.",
+      "Review my Supabase schema and RLS policies for security issues.",
+      "Optimize my Postgres queries and indexes using Supabase best practices."
+    ],
+    "developerName": "Supabase",
+    "displayName": "Supabase",
+    "logo": "./assets/logo.png",
+    "longDescription": "Supabase 官方 Codex 插件。包含 Supabase 开发和 Postgres 最佳实践的智能体技能，以及 MCP 服务器集成，可直接在 Codex 中管理 Supabase 项目。",
+    "privacyPolicyURL": "https://supabase.com/privacy",
+    "shortDescription": "管理和查询数据库",
+    "supportURL": "https://supabase.com/support",
+    "termsOfServiceURL": "https://supabase.com/terms",
+    "websiteURL": "https://supabase.com"
+  },
+  "keywords": [
+    "supabase",
+    "postgres",
+    "database",
+    "backend",
+    "mcp"
+  ],
+  "license": "MIT",
+  "name": "supabase",
+  "repository": "https://github.com/supabase-community/supabase-plugin",
+  "skills": "./skills/",
+  "version": "1.0.0"
+}

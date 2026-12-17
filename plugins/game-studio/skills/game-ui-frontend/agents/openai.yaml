@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏界面前端"
+  short_description: "设计浏览器游戏的 HUD、菜单与覆盖层。"
+  default_prompt: "Design a browser-game UI layer that supports the play experience without crowding the playfield."

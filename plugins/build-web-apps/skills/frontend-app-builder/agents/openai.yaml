@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端应用构建器"
+  short_description: "根据高质感视觉概念构建前端应用。"
+  default_prompt: "Design a new landing page for my new SaaS product."

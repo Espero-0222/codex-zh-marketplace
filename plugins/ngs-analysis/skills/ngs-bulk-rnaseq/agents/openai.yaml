@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bulk RNA-seq"
+  short_description: "规划 bulk RNA-seq 计数与差异表达分析。"
+  default_prompt: "Inspect my bulk RNA-seq inputs, route count generation versus differential expression, resolve required metadata, check public tools, and prepare a preflight-first plan."

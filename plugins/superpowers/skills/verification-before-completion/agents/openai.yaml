@@ -1,0 +1,3 @@
+interface:
+  display_name: "完成前验证"
+  short_description: "在宣布成功前用命令和输出验证结论。"

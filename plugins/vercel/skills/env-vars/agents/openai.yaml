@@ -1,0 +1,3 @@
+interface:
+  display_name: "环境变量"
+  short_description: "Vercel 环境变量专家指南。"

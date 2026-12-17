@@ -1,0 +1,51 @@
+{
+  "name": "openai-developers",
+  "version": "1.2.3",
+  "description": "使用 OpenAI API、Agents SDK 和 ChatGPT Apps 构建应用，并可在 Codex 中创建和保存 OpenAI API 密钥。",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://platform.openai.com/",
+  "repository": "https://github.com/openai/plugins/tree/main/plugins/openai-developers",
+  "license": "Proprietary",
+  "keywords": [
+    "openai-platform",
+    "api-key",
+    "agents-sdk",
+    "agents",
+    "chatgpt-apps",
+    "apps-sdk",
+    "mcp",
+    "submissions",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "OpenAI 开发者",
+    "shortDescription": "按 OpenAI 最佳实践开发 AI 应用、智能体与 ChatGPT 应用",
+    "longDescription": "在 Codex 中使用 OpenAI 开发者资源，借助 OpenAI 文档、OpenAI API、Apps SDK 和 Agents SDK 构建 AI 应用、智能体与 ChatGPT 应用。连接 OpenAI Platform（platform.openai.com），使用真实 OpenAI API 密钥即可开箱运行 Codex 构建的应用。通过 Deployment Manager 运行并在本地部署 Agents SDK 项目，搭建 ChatGPT Apps 脚手架，并准备提交审核所需产物。",
+    "developerName": "OpenAI",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://platform.openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/row-terms-of-use/",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Create an OpenAI API key to use in this project",
+      "Build an agent with the Agents SDK",
+      "Build a ChatGPT app from my local MCP server and widget idea."
+    ],
+    "brandColor": "#10A37F",
+    "screenshots": []
+  }
+}

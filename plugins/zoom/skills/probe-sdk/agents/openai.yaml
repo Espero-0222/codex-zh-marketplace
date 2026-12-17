@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zoom Probe SDK"
+  short_description: "用于 Probe SDK。"
+policy:
+  allow_implicit_invocation: false

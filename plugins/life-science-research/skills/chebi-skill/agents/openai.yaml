@@ -1,0 +1,3 @@
+interface:
+  display_name: "ChEBI"
+  short_description: "获取 ChEBI 化合物摘要。"

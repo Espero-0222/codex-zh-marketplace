@@ -1,0 +1,4 @@
+interface:
+  display_name: "精灵图流水线"
+  short_description: "生成并规范化 2D 精灵动画。"
+  default_prompt: "Create and normalize 2D sprite animation assets for a browser game with consistent scale and anchors."

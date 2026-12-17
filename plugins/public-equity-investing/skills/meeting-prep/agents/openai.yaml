@@ -1,0 +1,7 @@
+interface:
+  display_name: "会议准备"
+  short_description: "创建公开股票会议简报、问题清单、证据请求与跟进准备。"
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false
