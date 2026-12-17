@@ -1,0 +1,30 @@
+{
+  "name": "codex-zh-localization",
+  "version": "1.0.0",
+  "description": "为 Codex / ChatGPT 桌面端提供简体中文界面：启用内置中文语言包、修正术语翻译，并对未覆盖的界面文案执行 DOM 回退翻译。",
+  "author": {
+    "name": "codex-zh-localization"
+  },
+  "license": "MIT",
+  "keywords": [
+    "localization",
+    "chinese",
+    "zh-CN",
+    "i18n",
+    "汉化",
+    "简体中文"
+  ],
+  "interface": {
+    "displayName": "Codex 中文本地化",
+    "shortDescription": "简体中文界面汉化",
+    "longDescription": "在未登录或语言切换失效时，让 Codex / ChatGPT 桌面端完整显示为简体中文。启用后通过本地伴随宿主加载官方中文词条（47,715 条），应用术语修正词条与硬编码文案的 DOM 回退；在插件管理中关闭开关即可立即恢复原始界面。",
+    "developerName": "codex-zh-localization",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [],
+    "composerIcon": "./assets/composer-icon.svg",
+    "logo": "./assets/logo.png",
+    "screenshots": [],
+    "brandColor": "#10A37F"
+  }
+}

@@ -5,6 +5,18 @@
   },
   "plugins": [
     {
+      "name": "codex-zh-localization",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-zh-localization"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "linear",
       "source": {
         "source": "local",
